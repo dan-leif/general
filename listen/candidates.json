@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T19:30+00:00",
+  "generated": "2026-11-28T18:17+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 6870,
       "minutes": 43,
       "full_text_in_feed": true,
-      "score": 29.2,
+      "score": 28.7,
       "matched": [
         "alignment",
         "agents",
@@ -35,10 +35,10 @@
       "author": "swyx .ai",
       "published": "2026-11-25T22:23:41+00:00",
       "summary": "November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.",
-      "words": 5186,
+      "words": 5199,
       "minutes": 32,
       "full_text_in_feed": true,
-      "score": 28.1,
+      "score": 27.6,
       "matched": [
         "alignment",
         "agents",
@@ -59,7 +59,7 @@
       "words": 6017,
       "minutes": 38,
       "full_text_in_feed": true,
-      "score": 24.7,
+      "score": 24.2,
       "matched": [
         "agents",
         "claude",
@@ -80,33 +80,13 @@
       "words": 3171,
       "minutes": 20,
       "full_text_in_feed": true,
-      "score": 20.0,
+      "score": 19.6,
       "matched": [
         "ai safety",
         "alignment",
         "claude",
         "anthropic",
         "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
-      "title": "Three LLM inflection points in twelve months",
-      "source": "Simon Willison's Weblog: Entries",
-      "author": "",
-      "published": "2026-11-24T23:02:07+00:00",
-      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In…",
-      "words": 1331,
-      "minutes": 8,
-      "full_text_in_feed": true,
-      "score": 14.6,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "frontier model"
       ],
       "done": false
     },
@@ -120,12 +100,32 @@
       "words": 1040,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 14.5,
+      "score": 14.1,
       "matched": [
         "ai safety",
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
+      "title": "Three LLM inflection points in twelve months",
+      "source": "Simon Willison's Weblog: Entries",
+      "author": "",
+      "published": "2026-11-24T23:02:07+00:00",
+      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In…",
+      "words": 1356,
+      "minutes": 8,
+      "full_text_in_feed": true,
+      "score": 14.1,
+      "matched": [
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "frontier model"
       ],
       "done": false
     },
@@ -139,13 +139,32 @@
       "words": 4937,
       "minutes": 31,
       "full_text_in_feed": true,
-      "score": 14.0,
+      "score": 13.5,
       "matched": [
         "agents",
         "claude",
         "anthropic",
         "openai",
         "jobs",
+        "reasoning"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "source": "Simon Willison's Weblog: Entries",
+      "author": "",
+      "published": "2026-11-28T17:45:40+00:00",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as…",
+      "words": 911,
+      "minutes": 6,
+      "full_text_in_feed": true,
+      "score": 13.0,
+      "matched": [
+        "claude",
+        "anthropic",
+        "openai",
         "reasoning"
       ],
       "done": false
@@ -160,7 +179,7 @@
       "words": 1981,
       "minutes": 12,
       "full_text_in_feed": true,
-      "score": 13.0,
+      "score": 12.5,
       "matched": [
         "agents",
         "claude",
@@ -180,7 +199,7 @@
       "words": 852,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 11.2,
+      "score": 10.7,
       "matched": [
         "agents",
         "claude",
@@ -198,7 +217,7 @@
       "words": 140,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 10.4,
+      "score": 9.9,
       "matched": [
         "agents",
         "open source"
@@ -215,7 +234,7 @@
       "words": 993,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 8.0,
+      "score": 7.5,
       "matched": [
         "anthropic"
       ],
@@ -231,7 +250,7 @@
       "words": 882,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 6.0,
+      "score": 5.6,
       "matched": [
         "agents",
         "claude"
@@ -248,10 +267,26 @@
       "words": 2082,
       "minutes": 13,
       "full_text_in_feed": true,
-      "score": 2.8,
+      "score": 2.3,
       "matched": [
         "agents",
         "claude"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/book-review-contest-2026-winners",
+      "title": "Book Review Contest 2026 Winners",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-11-27T20:32:19+00:00",
+      "summary": "...",
+      "words": 1334,
+      "minutes": 8,
+      "full_text_in_feed": true,
+      "score": 1.5,
+      "matched": [
+        "ai safety"
       ],
       "done": false
     },
@@ -265,7 +300,7 @@
       "words": 206,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 1.8,
+      "score": 1.4,
       "matched": [
         "agents"
       ],
@@ -281,10 +316,24 @@
       "words": 226,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 0.5,
+      "score": -0.0,
       "matched": [
         "ai policy"
       ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/azeems-gift-guide-2026",
+      "title": "🎁 Azeem’s holiday gift guide",
+      "source": "Exponential View",
+      "author": "Azeem Azhar",
+      "published": "2026-11-28T07:23:29+00:00",
+      "summary": "My favorite stationery, long flight must-haves, books, records & the best phone since the Nokia 6110",
+      "words": 506,
+      "minutes": 3,
+      "full_text_in_feed": true,
+      "score": -0.2,
+      "matched": [],
       "done": false
     },
     {
@@ -297,7 +346,7 @@
       "words": 170,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.0,
+      "score": -1.5,
       "matched": [
         "agents"
       ],
@@ -313,7 +362,7 @@
       "words": 113,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -2.1,
+      "score": -2.6,
       "matched": [],
       "done": false
     }
