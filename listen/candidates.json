@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T18:17+00:00",
+  "generated": "2026-11-29T18:44+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 6870,
       "minutes": 43,
       "full_text_in_feed": true,
-      "score": 28.7,
+      "score": 28.2,
       "matched": [
         "alignment",
         "agents",
@@ -38,7 +38,7 @@
       "words": 5199,
       "minutes": 32,
       "full_text_in_feed": true,
-      "score": 27.6,
+      "score": 27.1,
       "matched": [
         "alignment",
         "agents",
@@ -59,7 +59,7 @@
       "words": 6017,
       "minutes": 38,
       "full_text_in_feed": true,
-      "score": 24.2,
+      "score": 23.7,
       "matched": [
         "agents",
         "claude",
@@ -80,7 +80,7 @@
       "words": 3171,
       "minutes": 20,
       "full_text_in_feed": true,
-      "score": 19.6,
+      "score": 19.1,
       "matched": [
         "ai safety",
         "alignment",
@@ -100,7 +100,7 @@
       "words": 1040,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 14.1,
+      "score": 13.6,
       "matched": [
         "ai safety",
         "claude",
@@ -119,7 +119,7 @@
       "words": 1356,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 14.1,
+      "score": 13.6,
       "matched": [
         "agents",
         "claude",
@@ -139,7 +139,7 @@
       "words": 4937,
       "minutes": 31,
       "full_text_in_feed": true,
-      "score": 13.5,
+      "score": 13.0,
       "matched": [
         "agents",
         "claude",
@@ -157,10 +157,10 @@
       "author": "",
       "published": "2026-11-28T17:45:40+00:00",
       "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as…",
-      "words": 911,
+      "words": 941,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 13.0,
+      "score": 12.5,
       "matched": [
         "claude",
         "anthropic",
@@ -179,31 +179,13 @@
       "words": 1981,
       "minutes": 12,
       "full_text_in_feed": true,
-      "score": 12.5,
+      "score": 12.0,
       "matched": [
         "agents",
         "claude",
         "anthropic",
         "openai",
         "jobs"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/ev-611",
-      "title": "🔮 Certified human, twin primes, Anthropic++ #611",
-      "source": "Exponential View",
-      "author": "Azeem Azhar",
-      "published": "2026-11-22T04:59:51+00:00",
-      "summary": "Your Sunday briefing on AI and exponential technologies",
-      "words": 852,
-      "minutes": 5,
-      "full_text_in_feed": true,
-      "score": 10.7,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic"
       ],
       "done": false
     },
@@ -217,7 +199,7 @@
       "words": 140,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 9.9,
+      "score": 9.4,
       "matched": [
         "agents",
         "open source"
@@ -234,7 +216,7 @@
       "words": 993,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 7.5,
+      "score": 7.0,
       "matched": [
         "anthropic"
       ],
@@ -250,7 +232,7 @@
       "words": 882,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 5.6,
+      "score": 5.1,
       "matched": [
         "agents",
         "claude"
@@ -267,7 +249,7 @@
       "words": 2082,
       "minutes": 13,
       "full_text_in_feed": true,
-      "score": 2.3,
+      "score": 1.8,
       "matched": [
         "agents",
         "claude"
@@ -281,10 +263,10 @@
       "author": "Scott Alexander",
       "published": "2026-11-27T20:32:19+00:00",
       "summary": "...",
-      "words": 1334,
+      "words": 1356,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 1.5,
+      "score": 1.0,
       "matched": [
         "ai safety"
       ],
@@ -300,7 +282,7 @@
       "words": 206,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 1.4,
+      "score": 0.9,
       "matched": [
         "agents"
       ],
@@ -316,7 +298,7 @@
       "words": 226,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.0,
+      "score": -0.5,
       "matched": [
         "ai policy"
       ],
@@ -332,21 +314,21 @@
       "words": 506,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": -0.2,
+      "score": -0.7,
       "matched": [],
       "done": false
     },
     {
-      "url": "https://www.astralcodexten.com/p/suggest-questions-for-the-2027-acxmetaculus",
-      "title": "Suggest Questions For The 2027 ACX/Metaculus Prediction Contest",
-      "source": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "published": "2026-11-21T19:00:45+00:00",
-      "summary": "...",
-      "words": 170,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -1.5,
+      "url": "https://www.exponentialview.co/p/ev-612",
+      "title": "🔮 The 1.3-second hijack, tokens over talent & robots vs. mirrors++",
+      "source": "Exponential View",
+      "author": "Azeem Azhar",
+      "published": "2026-11-29T04:42:33+00:00",
+      "summary": "Your Sunday briefing on AI and the exponential age",
+      "words": 476,
+      "minutes": 3,
+      "full_text_in_feed": true,
+      "score": -1.3,
       "matched": [
         "agents"
       ],
@@ -362,7 +344,7 @@
       "words": 113,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -2.6,
+      "score": -3.1,
       "matched": [],
       "done": false
     }
