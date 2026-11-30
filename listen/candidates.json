@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T18:44+00:00",
+  "generated": "2026-11-30T23:27+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 6870,
       "minutes": 43,
       "full_text_in_feed": true,
-      "score": 28.2,
+      "score": 27.6,
       "matched": [
         "alignment",
         "agents",
@@ -38,7 +38,7 @@
       "words": 5199,
       "minutes": 32,
       "full_text_in_feed": true,
-      "score": 27.1,
+      "score": 26.5,
       "matched": [
         "alignment",
         "agents",
@@ -59,7 +59,7 @@
       "words": 6017,
       "minutes": 38,
       "full_text_in_feed": true,
-      "score": 23.7,
+      "score": 23.1,
       "matched": [
         "agents",
         "claude",
@@ -67,6 +67,25 @@
         "openai",
         "frontier model",
         "regulation"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "source": "AI - Ars Technica",
+      "author": "Kyle Orland",
+      "published": "2026-11-30T17:22:08+00:00",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "words": 192,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": 18.9,
+      "matched": [
+        "alignment",
+        "anthropic",
+        "frontier model",
+        "reasoning"
       ],
       "done": false
     },
@@ -80,13 +99,32 @@
       "words": 3171,
       "minutes": 20,
       "full_text_in_feed": true,
-      "score": 19.1,
+      "score": 18.5,
       "matched": [
         "ai safety",
         "alignment",
         "claude",
         "anthropic",
         "reasoning"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "title": "The Organizational AI Gap",
+      "source": "One Useful Thing",
+      "author": "Ethan Mollick",
+      "published": "2026-11-30T22:03:20+00:00",
+      "summary": "Single-player AIs in a multiplayer world",
+      "words": 3400,
+      "minutes": 21,
+      "full_text_in_feed": true,
+      "score": 16.0,
+      "matched": [
+        "agents",
+        "claude",
+        "anthropic",
+        "openai"
       ],
       "done": false
     },
@@ -100,7 +138,7 @@
       "words": 1040,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 13.6,
+      "score": 13.0,
       "matched": [
         "ai safety",
         "claude",
@@ -119,34 +157,13 @@
       "words": 1356,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 13.6,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "frontier model"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
-      "title": "Management consulting is not a thin wrapper on intelligence",
-      "source": "AI as Normal Technology",
-      "author": "Sayash Kapoor",
-      "published": "2026-11-23T20:12:32+00:00",
-      "summary": "Consulting as a test case for AI's impact on knowledge work",
-      "words": 4937,
-      "minutes": 31,
-      "full_text_in_feed": true,
       "score": 13.0,
       "matched": [
         "agents",
         "claude",
         "anthropic",
         "openai",
-        "jobs",
-        "reasoning"
+        "frontier model"
       ],
       "done": false
     },
@@ -160,7 +177,7 @@
       "words": 941,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 12.5,
+      "score": 11.9,
       "matched": [
         "claude",
         "anthropic",
@@ -170,22 +187,56 @@
       "done": false
     },
     {
-      "url": "https://www.understandingai.org/p/the-five-most-important-debates-in",
-      "title": "The five most important debates in AI right now",
-      "source": "Understanding AI",
-      "author": "Timothy B. Lee",
-      "published": "2026-11-23T19:31:14+00:00",
-      "summary": "The best arguments for — and against — an AI bubble, a cyber-apocalypse, and recursive self-improvement.",
-      "words": 1981,
-      "minutes": 12,
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Will Douglas Heaven",
+      "published": "2026-11-30T18:19:07+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of…",
+      "words": 978,
+      "minutes": 6,
       "full_text_in_feed": true,
-      "score": 12.0,
+      "score": 11.9,
       "matched": [
         "agents",
         "claude",
         "anthropic",
-        "openai",
-        "jobs"
+        "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Amit Katwala",
+      "published": "2026-11-30T16:40:30+00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical…",
+      "words": 1231,
+      "minutes": 8,
+      "full_text_in_feed": true,
+      "score": 10.9,
+      "matched": [
+        "agents",
+        "claude",
+        "anthropic",
+        "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "source": "AI - Ars Technica",
+      "author": "Scharon Harding",
+      "published": "2026-11-30T20:13:36+00:00",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "words": 130,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": 9.9,
+      "matched": [
+        "agents"
       ],
       "done": false
     },
@@ -199,7 +250,7 @@
       "words": 140,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 9.4,
+      "score": 8.8,
       "matched": [
         "agents",
         "open source"
@@ -207,52 +258,38 @@
       "done": false
     },
     {
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "title": "Greater Zurich: A frontier lab for physical AI",
       "source": "Artificial intelligence – MIT Technology Review",
-      "author": "James O'Donnell",
-      "published": "2026-11-23T17:36:08+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor…",
-      "words": 993,
-      "minutes": 6,
+      "author": "Greater Zurich Area",
+      "published": "2026-11-30T13:00:00+00:00",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a…",
+      "words": 1056,
+      "minutes": 7,
       "full_text_in_feed": true,
-      "score": 7.0,
+      "score": 4.8,
       "matched": [
-        "anthropic"
+        "anthropic",
+        "openai",
+        "regulation"
       ],
       "done": false
     },
     {
-      "url": "https://simonwillison.net/2026/Nov/23/ladybird",
-      "title": "Ladybird's first alpha release",
-      "source": "Simon Willison's Weblog: Entries",
-      "author": "",
-      "published": "2026-11-23T21:46:35+00:00",
-      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz…",
-      "words": 882,
-      "minutes": 6,
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "title": "My recent talks on the state of post-training & open models",
+      "source": "Interconnects AI",
+      "author": "Nathan Lambert",
+      "published": "2026-11-30T14:15:28+00:00",
+      "summary": "Some things I’ve spent a lot of time on in the last few months.",
+      "words": 752,
+      "minutes": 5,
       "full_text_in_feed": true,
-      "score": 5.1,
+      "score": 3.8,
       "matched": [
-        "agents",
-        "claude"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems",
-      "title": "AI is straining America’s open records systems",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "Matthew King",
-      "published": "2026-11-25T10:00:00+00:00",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a…",
-      "words": 2082,
-      "minutes": 13,
-      "full_text_in_feed": true,
-      "score": 1.8,
-      "matched": [
-        "agents",
-        "claude"
+        "frontier model",
+        "economics",
+        "reasoning"
       ],
       "done": false
     },
@@ -266,42 +303,24 @@
       "words": 1356,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 1.0,
+      "score": 0.4,
       "matched": [
         "ai safety"
       ],
       "done": false
     },
     {
-      "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai",
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "source": "AI - Ars Technica",
-      "author": "Ryan Whitwam",
-      "published": "2026-11-23T12:00:00+00:00",
-      "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "words": 206,
+      "url": "https://www.exponentialview.co/p/monday-data-300-years-tech-booms",
+      "title": "📈 What 300 years of tech booms tell us about AI",
+      "source": "Exponential View",
+      "author": "Nathan Warren",
+      "published": "2026-11-30T11:08:09+00:00",
+      "summary": "Three in four technology booms that needed a physical buildout ended in a bust...",
+      "words": 209,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 0.9,
-      "matched": [
-        "agents"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9",
-      "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-      "source": "AI - Ars Technica",
-      "author": "Ryan Whitwam",
-      "published": "2026-11-24T17:34:34+00:00",
-      "summary": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
-      "words": 226,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -0.5,
-      "matched": [
-        "ai policy"
-      ],
+      "score": -0.3,
+      "matched": [],
       "done": false
     },
     {
@@ -314,7 +333,7 @@
       "words": 506,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": -0.7,
+      "score": -1.3,
       "matched": [],
       "done": false
     },
@@ -328,24 +347,10 @@
       "words": 476,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": -1.3,
+      "score": -1.9,
       "matched": [
         "agents"
       ],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/monday-data-turbulence-is-getting-weirder",
-      "title": "📈 Monday data: Turbulence is getting weirder, and nobody knows why",
-      "source": "Exponential View",
-      "author": "Hannah Petrovic",
-      "published": "2026-11-23T13:25:46+00:00",
-      "summary": "El Niño and climate change don't fully explain it",
-      "words": 113,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -3.1,
-      "matched": [],
       "done": false
     }
   ]
