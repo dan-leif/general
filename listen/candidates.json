@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T23:27+00:00",
+  "generated": "2026-12-02T08:03+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -7,27 +7,6 @@
     "https://garymarcus.substack.com/feed: HTTP Error 403: Forbidden"
   ],
   "items": [
-    {
-      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
-      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-11-24T04:14:16+00:00",
-      "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-      "words": 6870,
-      "minutes": 43,
-      "full_text_in_feed": true,
-      "score": 27.6,
-      "matched": [
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "frontier model"
-      ],
-      "done": false
-    },
     {
       "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them",
       "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
@@ -38,7 +17,7 @@
       "words": 5199,
       "minutes": 32,
       "full_text_in_feed": true,
-      "score": 26.5,
+      "score": 25.8,
       "matched": [
         "alignment",
         "agents",
@@ -50,23 +29,44 @@
       "done": false
     },
     {
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
       "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-11-25T04:29:07+00:00",
-      "summary": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
-      "words": 6017,
-      "minutes": 38,
+      "author": "swyx .ai, Richard MacManus",
+      "published": "2026-12-02T00:02:51+00:00",
+      "summary": "December 1, 2026 — Amazon, the open frontier lab?",
+      "words": 5839,
+      "minutes": 36,
       "full_text_in_feed": true,
-      "score": 23.1,
+      "score": 23.8,
       "matched": [
+        "alignment",
         "agents",
         "claude",
         "anthropic",
         "openai",
-        "frontier model",
-        "regulation"
+        "reasoning"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2026-11-28T03:45:59+00:00",
+      "summary": "November 27, 2026 — How frontier labs buy training data.",
+      "words": 6242,
+      "minutes": 39,
+      "full_text_in_feed": true,
+      "score": 21.9,
+      "matched": [
+        "alignment",
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "economics"
       ],
       "done": false
     },
@@ -80,7 +80,7 @@
       "words": 192,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 18.9,
+      "score": 18.2,
       "matched": [
         "alignment",
         "anthropic",
@@ -99,13 +99,33 @@
       "words": 3171,
       "minutes": 20,
       "full_text_in_feed": true,
-      "score": 18.5,
+      "score": 17.8,
       "matched": [
         "ai safety",
         "alignment",
         "claude",
         "anthropic",
         "reasoning"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+      "title": "Building the next cognitive network",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "MIT Technology Review Insights",
+      "published": "2026-12-01T15:00:00+00:00",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s…",
+      "words": 1192,
+      "minutes": 7,
+      "full_text_in_feed": true,
+      "score": 15.6,
+      "matched": [
+        "alignment",
+        "agents",
+        "anthropic",
+        "reasoning",
+        "open source"
       ],
       "done": false
     },
@@ -119,51 +139,12 @@
       "words": 3400,
       "minutes": 21,
       "full_text_in_feed": true,
-      "score": 16.0,
+      "score": 15.3,
       "matched": [
         "agents",
         "claude",
         "anthropic",
         "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.understandingai.org/p/an-anthropic-mathematician-just-solved",
-      "title": "An Anthropic mathematician just solved math’s most famous problem",
-      "source": "Understanding AI",
-      "author": "Kai Williams",
-      "published": "2026-11-24T21:43:33+00:00",
-      "summary": "Is solving the Riemann Hypothesis a “coal mine canary for dangerously advanced AI?”",
-      "words": 1040,
-      "minutes": 6,
-      "full_text_in_feed": true,
-      "score": 13.0,
-      "matched": [
-        "ai safety",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
-      "title": "Three LLM inflection points in twelve months",
-      "source": "Simon Willison's Weblog: Entries",
-      "author": "",
-      "published": "2026-11-24T23:02:07+00:00",
-      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In…",
-      "words": 1356,
-      "minutes": 8,
-      "full_text_in_feed": true,
-      "score": 13.0,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "frontier model"
       ],
       "done": false
     },
@@ -177,7 +158,7 @@
       "words": 941,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 11.9,
+      "score": 11.2,
       "matched": [
         "claude",
         "anthropic",
@@ -193,10 +174,10 @@
       "author": "Will Douglas Heaven",
       "published": "2026-11-30T18:19:07+00:00",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of…",
-      "words": 978,
+      "words": 985,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 11.9,
+      "score": 11.2,
       "matched": [
         "agents",
         "claude",
@@ -215,7 +196,7 @@
       "words": 1231,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 10.9,
+      "score": 10.2,
       "matched": [
         "agents",
         "claude",
@@ -234,44 +215,25 @@
       "words": 130,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 9.9,
+      "score": 9.3,
       "matched": [
         "agents"
       ],
       "done": false
     },
     {
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "source": "AI - Ars Technica",
       "author": "Dan Goodin",
-      "published": "2026-11-24T12:30:05+00:00",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "words": 140,
+      "published": "2026-12-01T19:17:08+00:00",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "words": 209,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 8.8,
+      "score": 7.7,
       "matched": [
-        "agents",
-        "open source"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "Greater Zurich Area",
-      "published": "2026-11-30T13:00:00+00:00",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a…",
-      "words": 1056,
-      "minutes": 7,
-      "full_text_in_feed": true,
-      "score": 4.8,
-      "matched": [
-        "anthropic",
-        "openai",
-        "regulation"
+        "anthropic"
       ],
       "done": false
     },
@@ -285,11 +247,61 @@
       "words": 752,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 3.8,
+      "score": 3.1,
       "matched": [
         "frontier model",
         "economics",
         "reasoning"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
+      "title": "The One Comment All The Real Effective Altruists Had About “The Altruists”",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-02T06:57:11+00:00",
+      "summary": "...",
+      "words": 956,
+      "minutes": 6,
+      "full_text_in_feed": true,
+      "score": 3.0,
+      "matched": [
+        "ai safety"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "source": "Simon Willison's Weblog: Entries",
+      "author": "",
+      "published": "2026-11-29T23:58:09+00:00",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread…",
+      "words": 657,
+      "minutes": 4,
+      "full_text_in_feed": true,
+      "score": 2.8,
+      "matched": [
+        "agents",
+        "claude",
+        "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/the-substack-bears-are-wrong",
+      "title": "🗞️ The Substack bears are wrong",
+      "source": "Exponential View",
+      "author": "Azeem Azhar",
+      "published": "2026-12-01T19:53:54+00:00",
+      "summary": "Business isn’t easy.... but then again it isn’t meant to be.",
+      "words": 566,
+      "minutes": 4,
+      "full_text_in_feed": true,
+      "score": 1.7,
+      "matched": [
+        "agents"
       ],
       "done": false
     },
@@ -303,7 +315,7 @@
       "words": 1356,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 0.4,
+      "score": -0.2,
       "matched": [
         "ai safety"
       ],
@@ -319,7 +331,7 @@
       "words": 209,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.3,
+      "score": -0.9,
       "matched": [],
       "done": false
     },
@@ -333,24 +345,8 @@
       "words": 506,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": -1.3,
+      "score": -2.0,
       "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/ev-612",
-      "title": "🔮 The 1.3-second hijack, tokens over talent & robots vs. mirrors++",
-      "source": "Exponential View",
-      "author": "Azeem Azhar",
-      "published": "2026-11-29T04:42:33+00:00",
-      "summary": "Your Sunday briefing on AI and the exponential age",
-      "words": 476,
-      "minutes": 3,
-      "full_text_in_feed": true,
-      "score": -1.9,
-      "matched": [
-        "agents"
-      ],
       "done": false
     }
   ]
