@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T12:41+00:00",
+  "generated": "2026-12-04T19:13+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -7,6 +7,27 @@
     "https://garymarcus.substack.com/feed: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2026-12-04T04:47:10+00:00",
+      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "words": 6026,
+      "minutes": 38,
+      "full_text_in_feed": true,
+      "score": 22.7,
+      "matched": [
+        "ai safety",
+        "alignment",
+        "agents",
+        "claude",
+        "anthropic",
+        "openai"
+      ],
+      "done": false
+    },
     {
       "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
       "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
@@ -17,7 +38,7 @@
       "words": 5638,
       "minutes": 35,
       "full_text_in_feed": true,
-      "score": 23.2,
+      "score": 22.6,
       "matched": [
         "alignment",
         "agents",
@@ -38,7 +59,7 @@
       "words": 6242,
       "minutes": 39,
       "full_text_in_feed": true,
-      "score": 21.3,
+      "score": 20.7,
       "matched": [
         "alignment",
         "agents",
@@ -59,7 +80,7 @@
       "words": 8587,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 19.7,
+      "score": 19.0,
       "matched": [
         "ai safety",
         "alignment",
@@ -67,27 +88,6 @@
         "claude",
         "anthropic",
         "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "source": "Latent Space",
-      "author": "Basil Chatha",
-      "published": "2026-11-26T23:02:48+00:00",
-      "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-      "words": 18595,
-      "minutes": 116,
-      "full_text_in_feed": true,
-      "score": 19.7,
-      "matched": [
-        "agents",
-        "claude",
-        "openai",
-        "frontier model",
-        "jobs",
-        "reasoning"
       ],
       "done": false
     },
@@ -101,7 +101,7 @@
       "words": 192,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 17.6,
+      "score": 17.0,
       "matched": [
         "alignment",
         "anthropic",
@@ -120,7 +120,7 @@
       "words": 1192,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 15.0,
+      "score": 14.4,
       "matched": [
         "alignment",
         "agents",
@@ -140,7 +140,7 @@
       "words": 3400,
       "minutes": 21,
       "full_text_in_feed": true,
-      "score": 14.7,
+      "score": 14.1,
       "matched": [
         "agents",
         "claude",
@@ -159,7 +159,7 @@
       "words": 941,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 10.6,
+      "score": 10.0,
       "matched": [
         "claude",
         "anthropic",
@@ -178,7 +178,7 @@
       "words": 985,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 10.6,
+      "score": 10.0,
       "matched": [
         "agents",
         "claude",
@@ -197,7 +197,7 @@
       "words": 1231,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 9.6,
+      "score": 8.9,
       "matched": [
         "agents",
         "claude",
@@ -216,9 +216,27 @@
       "words": 130,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 8.7,
+      "score": 8.0,
       "matched": [
         "agents"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/real-americans-on-ai",
+      "title": "Real Americans On AI",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-03T20:10:01+00:00",
+      "summary": "...",
+      "words": 1146,
+      "minutes": 7,
+      "full_text_in_feed": true,
+      "score": 6.5,
+      "matched": [
+        "claude",
+        "anthropic",
+        "jobs"
       ],
       "done": false
     },
@@ -232,7 +250,7 @@
       "words": 209,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 7.1,
+      "score": 6.5,
       "matched": [
         "anthropic"
       ],
@@ -248,7 +266,7 @@
       "words": 752,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 2.5,
+      "score": 1.9,
       "matched": [
         "frontier model",
         "economics",
@@ -266,7 +284,7 @@
       "words": 956,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 2.4,
+      "score": 1.7,
       "matched": [
         "ai safety"
       ],
@@ -282,7 +300,7 @@
       "words": 657,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": 2.2,
+      "score": 1.6,
       "matched": [
         "agents",
         "claude",
@@ -300,7 +318,7 @@
       "words": 566,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": 1.2,
+      "score": 0.5,
       "matched": [
         "agents"
       ],
@@ -316,24 +334,8 @@
       "words": 572,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": -0.1,
-      "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://www.astralcodexten.com/p/book-review-contest-2026-winners",
-      "title": "Book Review Contest 2026 Winners",
-      "source": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "published": "2026-11-27T20:32:19+00:00",
-      "summary": "...",
-      "words": 1356,
-      "minutes": 8,
-      "full_text_in_feed": true,
       "score": -0.8,
-      "matched": [
-        "ai safety"
-      ],
+      "matched": [],
       "done": false
     },
     {
@@ -346,7 +348,7 @@
       "words": 209,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.5,
+      "score": -2.2,
       "matched": [],
       "done": false
     },
@@ -360,7 +362,7 @@
       "words": 506,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": -2.6,
+      "score": -3.2,
       "matched": [],
       "done": false
     }
