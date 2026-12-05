@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T19:13+00:00",
+  "generated": "2026-12-05T18:49+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -7,6 +7,27 @@
     "https://garymarcus.substack.com/feed: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2026-12-05T02:53:58+00:00",
+      "summary": "December 4, 2026 — Is this loss?",
+      "words": 6245,
+      "minutes": 39,
+      "full_text_in_feed": true,
+      "score": 35.7,
+      "matched": [
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "frontier model",
+        "regulation"
+      ],
+      "done": false
+    },
     {
       "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
       "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
@@ -17,7 +38,7 @@
       "words": 6026,
       "minutes": 38,
       "full_text_in_feed": true,
-      "score": 22.7,
+      "score": 22.2,
       "matched": [
         "ai safety",
         "alignment",
@@ -38,7 +59,7 @@
       "words": 5638,
       "minutes": 35,
       "full_text_in_feed": true,
-      "score": 22.6,
+      "score": 22.1,
       "matched": [
         "alignment",
         "agents",
@@ -46,27 +67,6 @@
         "anthropic",
         "openai",
         "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-11-28T03:45:59+00:00",
-      "summary": "November 27, 2026 — How frontier labs buy training data.",
-      "words": 6242,
-      "minutes": 39,
-      "full_text_in_feed": true,
-      "score": 20.7,
-      "matched": [
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "economics"
       ],
       "done": false
     },
@@ -80,7 +80,7 @@
       "words": 8587,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 19.0,
+      "score": 18.5,
       "matched": [
         "ai safety",
         "alignment",
@@ -101,7 +101,7 @@
       "words": 192,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 17.0,
+      "score": 16.5,
       "matched": [
         "alignment",
         "anthropic",
@@ -120,7 +120,7 @@
       "words": 1192,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 14.4,
+      "score": 13.9,
       "matched": [
         "alignment",
         "agents",
@@ -140,31 +140,12 @@
       "words": 3400,
       "minutes": 21,
       "full_text_in_feed": true,
-      "score": 14.1,
+      "score": 13.6,
       "matched": [
         "agents",
         "claude",
         "anthropic",
         "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "source": "Simon Willison's Weblog: Entries",
-      "author": "",
-      "published": "2026-11-28T17:45:40+00:00",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as…",
-      "words": 941,
-      "minutes": 6,
-      "full_text_in_feed": true,
-      "score": 10.0,
-      "matched": [
-        "claude",
-        "anthropic",
-        "openai",
-        "reasoning"
       ],
       "done": false
     },
@@ -178,7 +159,7 @@
       "words": 985,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 10.0,
+      "score": 9.5,
       "matched": [
         "agents",
         "claude",
@@ -197,7 +178,7 @@
       "words": 1231,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 8.9,
+      "score": 8.5,
       "matched": [
         "agents",
         "claude",
@@ -216,7 +197,7 @@
       "words": 130,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 8.0,
+      "score": 7.5,
       "matched": [
         "agents"
       ],
@@ -232,7 +213,7 @@
       "words": 1146,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 6.5,
+      "score": 6.0,
       "matched": [
         "claude",
         "anthropic",
@@ -250,7 +231,7 @@
       "words": 209,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 6.5,
+      "score": 6.0,
       "matched": [
         "anthropic"
       ],
@@ -266,7 +247,7 @@
       "words": 752,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 1.9,
+      "score": 1.4,
       "matched": [
         "frontier model",
         "economics",
@@ -284,7 +265,7 @@
       "words": 956,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 1.7,
+      "score": 1.3,
       "matched": [
         "ai safety"
       ],
@@ -300,7 +281,7 @@
       "words": 657,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": 1.6,
+      "score": 1.1,
       "matched": [
         "agents",
         "claude",
@@ -318,23 +299,23 @@
       "words": 566,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": 0.5,
+      "score": 0.0,
       "matched": [
         "agents"
       ],
       "done": false
     },
     {
-      "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always",
-      "title": "The “Project Of Software” Has Always Been Complete",
+      "url": "https://www.astralcodexten.com/p/among-the-giants",
+      "title": "Among The Giants",
       "source": "Astral Codex Ten",
       "author": "Scott Alexander",
-      "published": "2026-12-03T05:32:29+00:00",
+      "published": "2026-12-04T19:48:48+00:00",
       "summary": "...",
-      "words": 572,
+      "words": 600,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": -0.8,
+      "score": -0.5,
       "matched": [],
       "done": false
     },
@@ -348,22 +329,24 @@
       "words": 209,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -2.2,
+      "score": -2.7,
       "matched": [],
       "done": false
     },
     {
-      "url": "https://www.exponentialview.co/p/azeems-gift-guide-2026",
-      "title": "🎁 Azeem’s holiday gift guide",
+      "url": "https://www.exponentialview.co/p/ev-612",
+      "title": "🔮 The 1.3-second hijack, tokens over talent & robots vs. mirrors++",
       "source": "Exponential View",
       "author": "Azeem Azhar",
-      "published": "2026-11-28T07:23:29+00:00",
-      "summary": "My favorite stationery, long flight must-haves, books, records & the best phone since the Nokia 6110",
-      "words": 506,
+      "published": "2026-11-29T04:42:33+00:00",
+      "summary": "Your Sunday briefing on AI and the exponential age",
+      "words": 476,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": -3.2,
-      "matched": [],
+      "score": -4.3,
+      "matched": [
+        "agents"
+      ],
       "done": false
     }
   ]
