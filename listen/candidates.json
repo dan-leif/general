@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T18:45+00:00",
+  "generated": "2026-12-07T23:52+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 6245,
       "minutes": 39,
       "full_text_in_feed": true,
-      "score": 35.2,
+      "score": 34.6,
       "matched": [
         "agents",
         "claude",
@@ -25,6 +25,27 @@
         "openai",
         "frontier model",
         "regulation"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Will Douglas Heaven",
+      "published": "2026-12-07T11:21:08+00:00",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that…",
+      "words": 2425,
+      "minutes": 15,
+      "full_text_in_feed": true,
+      "score": 29.7,
+      "matched": [
+        "ai safety",
+        "alignment",
+        "agents",
+        "claude",
+        "anthropic",
+        "openai"
       ],
       "done": false
     },
@@ -38,7 +59,7 @@
       "words": 6026,
       "minutes": 38,
       "full_text_in_feed": true,
-      "score": 21.7,
+      "score": 21.1,
       "matched": [
         "ai safety",
         "alignment",
@@ -59,7 +80,7 @@
       "words": 5638,
       "minutes": 35,
       "full_text_in_feed": true,
-      "score": 21.6,
+      "score": 21.0,
       "matched": [
         "alignment",
         "agents",
@@ -80,7 +101,7 @@
       "words": 8587,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 18.0,
+      "score": 17.4,
       "matched": [
         "ai safety",
         "alignment",
@@ -92,21 +113,23 @@
       "done": false
     },
     {
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "source": "AI - Ars Technica",
-      "author": "Kyle Orland",
-      "published": "2026-11-30T17:22:08+00:00",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "words": 192,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": 16.0,
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "title": "RSI's human factors",
+      "source": "Interconnects AI",
+      "author": "Nathan Lambert",
+      "published": "2026-12-07T22:01:39+00:00",
+      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "words": 1434,
+      "minutes": 9,
+      "full_text_in_feed": true,
+      "score": 17.0,
       "matched": [
-        "alignment",
+        "ai safety",
+        "agents",
+        "claude",
         "anthropic",
-        "frontier model",
-        "reasoning"
+        "openai",
+        "frontier model"
       ],
       "done": false
     },
@@ -120,32 +143,13 @@
       "words": 1192,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 13.4,
+      "score": 12.8,
       "matched": [
         "alignment",
         "agents",
         "anthropic",
         "reasoning",
         "open source"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "title": "The Organizational AI Gap",
-      "source": "One Useful Thing",
-      "author": "Ethan Mollick",
-      "published": "2026-11-30T22:03:20+00:00",
-      "summary": "Single-player AIs in a multiplayer world",
-      "words": 3400,
-      "minutes": 21,
-      "full_text_in_feed": true,
-      "score": 13.1,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
       ],
       "done": false
     },
@@ -159,7 +163,7 @@
       "words": 1424,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 12.5,
+      "score": 11.9,
       "matched": [
         "alignment",
         "agents",
@@ -169,56 +173,38 @@
       "done": false
     },
     {
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "source": "Artificial intelligence – MIT Technology Review",
-      "author": "Will Douglas Heaven",
-      "published": "2026-11-30T18:19:07+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of…",
-      "words": 985,
-      "minutes": 6,
+      "author": "James O'Donnell",
+      "published": "2026-12-07T18:28:21+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is…",
+      "words": 812,
+      "minutes": 5,
+      "full_text_in_feed": true,
+      "score": 9.9,
+      "matched": [
+        "claude",
+        "anthropic",
+        "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
+      "title": "Testing The Multiple Stage Fallacy",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-07T23:50:02+00:00",
+      "summary": "...",
+      "words": 3563,
+      "minutes": 22,
       "full_text_in_feed": true,
       "score": 9.0,
       "matched": [
-        "agents",
+        "ai safety",
         "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "Amit Katwala",
-      "published": "2026-11-30T16:40:30+00:00",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical…",
-      "words": 1231,
-      "minutes": 8,
-      "full_text_in_feed": true,
-      "score": 8.0,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "source": "AI - Ars Technica",
-      "author": "Scharon Harding",
-      "published": "2026-11-30T20:13:36+00:00",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "words": 130,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": 7.0,
-      "matched": [
-        "agents"
+        "reasoning"
       ],
       "done": false
     },
@@ -232,7 +218,7 @@
       "words": 956,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 6.8,
+      "score": 6.2,
       "matched": [
         "claude",
         "anthropic",
@@ -250,7 +236,7 @@
       "words": 1146,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 5.5,
+      "score": 4.9,
       "matched": [
         "claude",
         "anthropic",
@@ -268,62 +254,71 @@
       "words": 209,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 5.5,
+      "score": 4.9,
       "matched": [
         "anthropic"
       ],
       "done": false
     },
     {
-      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "title": "My recent talks on the state of post-training & open models",
-      "source": "Interconnects AI",
-      "author": "Nathan Lambert",
-      "published": "2026-11-30T14:15:28+00:00",
-      "summary": "Some things I’ve spent a lot of time on in the last few months.",
-      "words": 752,
-      "minutes": 5,
-      "full_text_in_feed": true,
-      "score": 0.9,
-      "matched": [
-        "frontier model",
-        "economics",
-        "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
-      "title": "The One Comment All The Real Effective Altruists Had About “The Altruists”",
-      "source": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "published": "2026-12-02T06:57:11+00:00",
-      "summary": "...",
-      "words": 956,
-      "minutes": 6,
-      "full_text_in_feed": true,
-      "score": 0.8,
-      "matched": [
-        "ai safety"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
       "source": "Simon Willison's Weblog: Entries",
       "author": "",
-      "published": "2026-11-29T23:58:09+00:00",
-      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread…",
-      "words": 657,
-      "minutes": 4,
-      "full_text_in_feed": true,
-      "score": 0.6,
+      "published": "2026-12-07T21:46:56+00:00",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades…",
+      "words": 312,
+      "minutes": 2,
+      "full_text_in_feed": false,
+      "score": 4.0,
       "matched": [
-        "agents",
-        "claude",
+        "claude"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/monday-data-7-dec-2026",
+      "title": "📈 Monday data: AI revenue hits $372 billion",
+      "source": "Exponential View",
+      "author": "",
+      "published": "2026-12-07T15:40:04+00:00",
+      "summary": "Plus: AI labs’ hiring priorities & vulnpocalypse",
+      "words": 137,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": 3.8,
+      "matched": [
+        "anthropic",
         "openai"
       ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "source": "AI - Ars Technica",
+      "author": "Jeremy Hsu",
+      "published": "2026-12-07T19:02:43+00:00",
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "words": 179,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -0.1,
+      "matched": [],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "source": "AI - Ars Technica",
+      "author": "Kyle Orland",
+      "published": "2026-12-07T17:52:54+00:00",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "words": 223,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -0.1,
+      "matched": [],
       "done": false
     },
     {
@@ -336,24 +331,10 @@
       "words": 566,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": -0.5,
+      "score": -1.1,
       "matched": [
         "agents"
       ],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/monday-data-300-years-tech-booms",
-      "title": "📈 What 300 years of tech booms tell us about AI",
-      "source": "Exponential View",
-      "author": "Nathan Warren",
-      "published": "2026-11-30T11:08:09+00:00",
-      "summary": "Three in four technology booms that needed a physical buildout ended in a bust...",
-      "words": 209,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -3.2,
-      "matched": [],
       "done": false
     }
   ]
