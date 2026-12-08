@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T23:52+00:00",
+  "generated": "2026-12-08T21:58+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 6245,
       "minutes": 39,
       "full_text_in_feed": true,
-      "score": 34.6,
+      "score": 34.1,
       "matched": [
         "agents",
         "claude",
@@ -35,10 +35,10 @@
       "author": "Will Douglas Heaven",
       "published": "2026-12-07T11:21:08+00:00",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that…",
-      "words": 2425,
+      "words": 2420,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 29.7,
+      "score": 29.3,
       "matched": [
         "ai safety",
         "alignment",
@@ -46,6 +46,27 @@
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2026-12-08T04:26:52+00:00",
+      "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "words": 7033,
+      "minutes": 44,
+      "full_text_in_feed": true,
+      "score": 20.6,
+      "matched": [
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "frontier model",
+        "regulation"
       ],
       "done": false
     },
@@ -59,7 +80,7 @@
       "words": 6026,
       "minutes": 38,
       "full_text_in_feed": true,
-      "score": 21.1,
+      "score": 20.6,
       "matched": [
         "ai safety",
         "alignment",
@@ -67,27 +88,6 @@
         "claude",
         "anthropic",
         "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
-      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-12-02T00:02:51+00:00",
-      "summary": "December 1, 2026 — Amazon, the open frontier lab?",
-      "words": 5638,
-      "minutes": 35,
-      "full_text_in_feed": true,
-      "score": 21.0,
-      "matched": [
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "reasoning"
       ],
       "done": false
     },
@@ -101,7 +101,7 @@
       "words": 8587,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 17.4,
+      "score": 17.0,
       "matched": [
         "ai safety",
         "alignment",
@@ -122,7 +122,7 @@
       "words": 1434,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 17.0,
+      "score": 16.5,
       "matched": [
         "ai safety",
         "agents",
@@ -130,26 +130,6 @@
         "anthropic",
         "openai",
         "frontier model"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
-      "title": "Building the next cognitive network",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "MIT Technology Review Insights",
-      "published": "2026-12-01T15:00:00+00:00",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s…",
-      "words": 1192,
-      "minutes": 7,
-      "full_text_in_feed": true,
-      "score": 12.8,
-      "matched": [
-        "alignment",
-        "agents",
-        "anthropic",
-        "reasoning",
-        "open source"
       ],
       "done": false
     },
@@ -163,7 +143,7 @@
       "words": 1424,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 11.9,
+      "score": 11.5,
       "matched": [
         "alignment",
         "agents",
@@ -182,7 +162,7 @@
       "words": 812,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 9.9,
+      "score": 9.4,
       "matched": [
         "claude",
         "anthropic",
@@ -197,10 +177,10 @@
       "author": "Scott Alexander",
       "published": "2026-12-07T23:50:02+00:00",
       "summary": "...",
-      "words": 3563,
+      "words": 3572,
       "minutes": 22,
       "full_text_in_feed": true,
-      "score": 9.0,
+      "score": 8.5,
       "matched": [
         "ai safety",
         "claude",
@@ -218,7 +198,7 @@
       "words": 956,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 6.2,
+      "score": 5.7,
       "matched": [
         "claude",
         "anthropic",
@@ -236,27 +216,11 @@
       "words": 1146,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 4.9,
+      "score": 4.5,
       "matched": [
         "claude",
         "anthropic",
         "jobs"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "source": "AI - Ars Technica",
-      "author": "Dan Goodin",
-      "published": "2026-12-01T19:17:08+00:00",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "words": 209,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": 4.9,
-      "matched": [
-        "anthropic"
       ],
       "done": false
     },
@@ -270,7 +234,7 @@
       "words": 312,
       "minutes": 2,
       "full_text_in_feed": false,
-      "score": 4.0,
+      "score": 3.5,
       "matched": [
         "claude"
       ],
@@ -286,7 +250,7 @@
       "words": 137,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 3.8,
+      "score": 3.4,
       "matched": [
         "anthropic",
         "openai"
@@ -294,47 +258,80 @@
       "done": false
     },
     {
-      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "source": "AI - Ars Technica",
-      "author": "Jeremy Hsu",
-      "published": "2026-12-07T19:02:43+00:00",
-      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-      "words": 179,
+      "author": "Dan Goodin",
+      "published": "2026-12-08T19:44:47+00:00",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "words": 119,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.1,
-      "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "source": "AI - Ars Technica",
-      "author": "Kyle Orland",
-      "published": "2026-12-07T17:52:54+00:00",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "words": 223,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -0.1,
-      "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/the-substack-bears-are-wrong",
-      "title": "🗞️ The Substack bears are wrong",
-      "source": "Exponential View",
-      "author": "Azeem Azhar",
-      "published": "2026-12-01T19:53:54+00:00",
-      "summary": "Business isn’t easy.... but then again it isn’t meant to be.",
-      "words": 566,
-      "minutes": 4,
-      "full_text_in_feed": true,
-      "score": -1.1,
+      "score": 2.0,
       "matched": [
         "agents"
       ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "source": "AI - Ars Technica",
+      "author": "Ashley Belanger",
+      "published": "2026-12-08T19:22:29+00:00",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "words": 220,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": 1.9,
+      "matched": [
+        "anthropic"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+      "title": "Building for two complementary modes of AI work",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "MIT Technology Review Insights",
+      "published": "2026-12-03T14:00:00+00:00",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where…",
+      "words": 1423,
+      "minutes": 9,
+      "full_text_in_feed": true,
+      "score": 0.3,
+      "matched": [
+        "agents",
+        "reasoning"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "source": "AI - Ars Technica",
+      "author": "Jeremy Hsu",
+      "published": "2026-12-08T19:53:50+00:00",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "words": 110,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -0.0,
+      "matched": [],
+      "done": false
+    },
+    {
+      "url": "https://www.understandingai.org/p/robotaxis-could-be-revolutionary",
+      "title": "Robotaxis could be revolutionary for blind people",
+      "source": "Understanding AI",
+      "author": "Dan Kagan-Kans",
+      "published": "2026-12-08T15:26:28+00:00",
+      "summary": "But wheelchair users worry about being left behind.",
+      "words": 2575,
+      "minutes": 16,
+      "full_text_in_feed": true,
+      "score": -0.1,
+      "matched": [],
       "done": false
     }
   ]
