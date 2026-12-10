@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T21:58+00:00",
+  "generated": "2026-12-10T00:58+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 6245,
       "minutes": 39,
       "full_text_in_feed": true,
-      "score": 34.1,
+      "score": 33.5,
       "matched": [
         "agents",
         "claude",
@@ -29,16 +29,37 @@
       "done": false
     },
     {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2026-12-09T12:07:44+00:00",
+      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "words": 8941,
+      "minutes": 56,
+      "full_text_in_feed": true,
+      "score": 29.7,
+      "matched": [
+        "ai safety",
+        "alignment",
+        "agents",
+        "claude",
+        "anthropic",
+        "openai"
+      ],
+      "done": false
+    },
+    {
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "source": "Artificial intelligence – MIT Technology Review",
       "author": "Will Douglas Heaven",
       "published": "2026-12-07T11:21:08+00:00",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that…",
-      "words": 2420,
+      "words": 2421,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 29.3,
+      "score": 28.7,
       "matched": [
         "ai safety",
         "alignment",
@@ -59,7 +80,7 @@
       "words": 7033,
       "minutes": 44,
       "full_text_in_feed": true,
-      "score": 20.6,
+      "score": 20.1,
       "matched": [
         "agents",
         "claude",
@@ -67,48 +88,6 @@
         "openai",
         "frontier model",
         "regulation"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-12-04T04:47:10+00:00",
-      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-      "words": 6026,
-      "minutes": 38,
-      "full_text_in_feed": true,
-      "score": 20.6,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "source": "Interconnects AI",
-      "author": "Nathan Lambert",
-      "published": "2026-12-02T19:56:47+00:00",
-      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
-      "words": 8587,
-      "minutes": 54,
-      "full_text_in_feed": true,
-      "score": 17.0,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
       ],
       "done": false
     },
@@ -122,7 +101,7 @@
       "words": 1434,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 16.5,
+      "score": 15.9,
       "matched": [
         "ai safety",
         "agents",
@@ -130,6 +109,26 @@
         "anthropic",
         "openai",
         "frontier model"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Amit Katwala",
+      "published": "2026-12-09T14:54:05+00:00",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel…",
+      "words": 1500,
+      "minutes": 9,
+      "full_text_in_feed": true,
+      "score": 14.8,
+      "matched": [
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "regulation"
       ],
       "done": false
     },
@@ -143,12 +142,30 @@
       "words": 1424,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 11.5,
+      "score": 10.9,
       "matched": [
         "alignment",
         "agents",
         "claude",
         "jobs"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+      "title": "The AI encryption scare, explained with a minimum of math and jargon",
+      "source": "Understanding AI",
+      "author": "Kai Williams",
+      "published": "2026-12-09T21:45:40+00:00",
+      "summary": "Public-key cryptography is the foundation of the Internet, and AI might break it.",
+      "words": 2978,
+      "minutes": 19,
+      "full_text_in_feed": true,
+      "score": 9.9,
+      "matched": [
+        "claude",
+        "anthropic",
+        "openai"
       ],
       "done": false
     },
@@ -159,10 +176,10 @@
       "author": "James O'Donnell",
       "published": "2026-12-07T18:28:21+00:00",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is…",
-      "words": 812,
+      "words": 813,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 9.4,
+      "score": 8.9,
       "matched": [
         "claude",
         "anthropic",
@@ -180,7 +197,7 @@
       "words": 3572,
       "minutes": 22,
       "full_text_in_feed": true,
-      "score": 8.5,
+      "score": 8.0,
       "matched": [
         "ai safety",
         "claude",
@@ -198,7 +215,7 @@
       "words": 956,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 5.7,
+      "score": 5.2,
       "matched": [
         "claude",
         "anthropic",
@@ -216,7 +233,7 @@
       "words": 1146,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 4.5,
+      "score": 3.9,
       "matched": [
         "claude",
         "anthropic",
@@ -231,10 +248,10 @@
       "author": "",
       "published": "2026-12-07T21:46:56+00:00",
       "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades…",
-      "words": 312,
+      "words": 338,
       "minutes": 2,
       "full_text_in_feed": false,
-      "score": 3.5,
+      "score": 2.9,
       "matched": [
         "claude"
       ],
@@ -250,7 +267,7 @@
       "words": 137,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 3.4,
+      "score": 2.8,
       "matched": [
         "anthropic",
         "openai"
@@ -267,7 +284,7 @@
       "words": 119,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 2.0,
+      "score": 1.4,
       "matched": [
         "agents"
       ],
@@ -283,40 +300,53 @@
       "words": 220,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 1.9,
+      "score": 1.4,
       "matched": [
         "anthropic"
       ],
       "done": false
     },
     {
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
-      "title": "Building for two complementary modes of AI work",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "MIT Technology Review Insights",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where…",
-      "words": 1423,
-      "minutes": 9,
+      "url": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive",
+      "title": "🔮 What would it take for orbital data centers to compete with Earth?",
+      "source": "Exponential View",
+      "author": "Hannah Petrovic",
+      "published": "2026-12-09T18:14:51+00:00",
+      "summary": "What will it take for orbit to be cheap enough to matter, and who wins?",
+      "words": 1228,
+      "minutes": 8,
       "full_text_in_feed": true,
-      "score": 0.3,
+      "score": 0.9,
       "matched": [
-        "agents",
-        "reasoning"
+        "economics"
       ],
       "done": false
     },
     {
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
       "source": "AI - Ars Technica",
-      "author": "Jeremy Hsu",
-      "published": "2026-12-08T19:53:50+00:00",
-      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-      "words": 110,
+      "author": "Ashley Belanger",
+      "published": "2026-12-09T21:15:28+00:00",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "words": 130,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.0,
+      "score": -0.1,
+      "matched": [],
+      "done": false
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "source": "Simon Willison's Weblog: Entries",
+      "author": "",
+      "published": "2026-12-09T04:01:29+00:00",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server)…",
+      "words": 834,
+      "minutes": 5,
+      "full_text_in_feed": true,
+      "score": -0.4,
       "matched": [],
       "done": false
     },
@@ -330,7 +360,7 @@
       "words": 2575,
       "minutes": 16,
       "full_text_in_feed": true,
-      "score": -0.1,
+      "score": -0.7,
       "matched": [],
       "done": false
     }
