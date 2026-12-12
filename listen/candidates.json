@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T03:36+00:00",
+  "generated": "2026-12-12T03:28+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -8,23 +8,23 @@
   ],
   "items": [
     {
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
       "source": "Latent Space",
       "author": "swyx .ai",
-      "published": "2026-12-05T02:53:58+00:00",
-      "summary": "December 4, 2026 — Is this loss?",
-      "words": 6245,
-      "minutes": 39,
+      "published": "2026-12-12T01:57:00+00:00",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "words": 8594,
+      "minutes": 54,
       "full_text_in_feed": true,
-      "score": 33.0,
+      "score": 31.0,
       "matched": [
+        "alignment",
         "agents",
         "claude",
         "anthropic",
         "openai",
-        "frontier model",
-        "regulation"
+        "frontier model"
       ],
       "done": false
     },
@@ -38,7 +38,7 @@
       "words": 8941,
       "minutes": 56,
       "full_text_in_feed": true,
-      "score": 29.2,
+      "score": 28.7,
       "matched": [
         "ai safety",
         "alignment",
@@ -59,7 +59,7 @@
       "words": 2421,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 28.2,
+      "score": 27.7,
       "matched": [
         "ai safety",
         "alignment",
@@ -80,7 +80,7 @@
       "words": 8429,
       "minutes": 53,
       "full_text_in_feed": true,
-      "score": 23.5,
+      "score": 23.0,
       "matched": [
         "alignment",
         "agents",
@@ -101,7 +101,7 @@
       "words": 1434,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 15.4,
+      "score": 14.9,
       "matched": [
         "ai safety",
         "agents",
@@ -122,7 +122,7 @@
       "words": 1500,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 14.2,
+      "score": 13.7,
       "matched": [
         "agents",
         "claude",
@@ -142,7 +142,7 @@
       "words": 1424,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 10.4,
+      "score": 9.9,
       "matched": [
         "alignment",
         "agents",
@@ -161,7 +161,7 @@
       "words": 2978,
       "minutes": 19,
       "full_text_in_feed": true,
-      "score": 9.4,
+      "score": 8.9,
       "matched": [
         "claude",
         "anthropic",
@@ -179,7 +179,7 @@
       "words": 813,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 8.3,
+      "score": 7.8,
       "matched": [
         "claude",
         "anthropic",
@@ -197,7 +197,7 @@
       "words": 3572,
       "minutes": 22,
       "full_text_in_feed": true,
-      "score": 7.4,
+      "score": 6.9,
       "matched": [
         "ai safety",
         "claude",
@@ -215,11 +215,44 @@
       "words": 956,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 4.6,
+      "score": 4.1,
       "matched": [
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "title": "Advice for new people in ML",
+      "source": "Interconnects AI",
+      "author": "Nathan Lambert",
+      "published": "2026-12-11T14:29:50+00:00",
+      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+      "words": 2251,
+      "minutes": 14,
+      "full_text_in_feed": true,
+      "score": 2.7,
+      "matched": [
+        "agents",
+        "open source"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/questionable-metaphors",
+      "title": "Questionable Metaphors",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-11T23:16:06+00:00",
+      "summary": "...",
+      "words": 1179,
+      "minutes": 7,
+      "full_text_in_feed": true,
+      "score": 1.9,
+      "matched": [
+        "anthropic"
       ],
       "done": false
     },
@@ -233,7 +266,7 @@
       "words": 338,
       "minutes": 2,
       "full_text_in_feed": false,
-      "score": 2.4,
+      "score": 1.9,
       "matched": [
         "claude"
       ],
@@ -249,7 +282,7 @@
       "words": 137,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 2.3,
+      "score": 1.8,
       "matched": [
         "anthropic",
         "openai"
@@ -266,7 +299,7 @@
       "words": 117,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 0.8,
+      "score": 0.3,
       "matched": [
         "reasoning"
       ],
@@ -282,7 +315,7 @@
       "words": 119,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 0.8,
+      "score": 0.3,
       "matched": [
         "agents"
       ],
@@ -298,7 +331,7 @@
       "words": 220,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 0.8,
+      "score": 0.3,
       "matched": [
         "anthropic"
       ],
@@ -314,24 +347,10 @@
       "words": 1228,
       "minutes": 8,
       "full_text_in_feed": true,
-      "score": 0.3,
+      "score": -0.2,
       "matched": [
         "economics"
       ],
-      "done": false
-    },
-    {
-      "url": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
-      "title": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
-      "source": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "published": "2026-12-11T01:31:38+00:00",
-      "summary": "...",
-      "words": 1850,
-      "minutes": 12,
-      "full_text_in_feed": true,
-      "score": -0.0,
-      "matched": [],
       "done": false
     },
     {
@@ -344,21 +363,7 @@
       "words": 834,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": -1.0,
-      "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://www.understandingai.org/p/robotaxis-could-be-revolutionary",
-      "title": "Robotaxis could be revolutionary for blind people",
-      "source": "Understanding AI",
-      "author": "Dan Kagan-Kans",
-      "published": "2026-12-08T15:26:28+00:00",
-      "summary": "But wheelchair users worry about being left behind.",
-      "words": 2575,
-      "minutes": 16,
-      "full_text_in_feed": true,
-      "score": -1.3,
+      "score": -1.5,
       "matched": [],
       "done": false
     }
