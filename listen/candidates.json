@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T02:04+00:00",
+  "generated": "2026-12-14T01:59+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 10046,
       "minutes": 63,
       "full_text_in_feed": true,
-      "score": 36.6,
+      "score": 36.1,
       "matched": [
         "ai safety",
         "alignment",
@@ -38,7 +38,7 @@
       "words": 8594,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 30.5,
+      "score": 30.0,
       "matched": [
         "alignment",
         "agents",
@@ -59,7 +59,7 @@
       "words": 8941,
       "minutes": 56,
       "full_text_in_feed": true,
-      "score": 28.2,
+      "score": 27.7,
       "matched": [
         "ai safety",
         "alignment",
@@ -80,7 +80,7 @@
       "words": 2421,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 27.2,
+      "score": 26.7,
       "matched": [
         "ai safety",
         "alignment",
@@ -101,7 +101,7 @@
       "words": 1434,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 14.4,
+      "score": 13.9,
       "matched": [
         "ai safety",
         "agents",
@@ -122,7 +122,7 @@
       "words": 1500,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 13.3,
+      "score": 12.8,
       "matched": [
         "agents",
         "claude",
@@ -142,11 +142,29 @@
       "words": 2978,
       "minutes": 19,
       "full_text_in_feed": true,
-      "score": 8.4,
+      "score": 7.9,
       "matched": [
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Simon Willison's Weblog: Entries",
+      "author": "",
+      "published": "2026-12-13T22:16:51+00:00",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and…",
+      "words": 1542,
+      "minutes": 10,
+      "full_text_in_feed": true,
+      "score": 6.9,
+      "matched": [
+        "claude",
+        "openai",
+        "reasoning"
       ],
       "done": false
     },
@@ -160,11 +178,29 @@
       "words": 813,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 7.3,
+      "score": 6.8,
       "matched": [
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/ev-614",
+      "title": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+      "source": "Exponential View",
+      "author": "Azeem Azhar",
+      "published": "2026-12-13T08:30:59+00:00",
+      "summary": "Your Sunday briefing on AI and the exponential age",
+      "words": 445,
+      "minutes": 3,
+      "full_text_in_feed": true,
+      "score": 6.6,
+      "matched": [
+        "agents",
+        "anthropic",
+        "economics"
       ],
       "done": false
     },
@@ -178,29 +214,11 @@
       "words": 3572,
       "minutes": 22,
       "full_text_in_feed": true,
-      "score": 6.5,
+      "score": 6.0,
       "matched": [
         "ai safety",
         "claude",
         "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/ev-613",
-      "title": "🔮 The internet under attack; the first month above 2°C & human-robot love++",
-      "source": "Exponential View",
-      "author": "Azeem Azhar",
-      "published": "2026-12-06T09:55:01+00:00",
-      "summary": "Your Sunday briefing on AI and the exponential age",
-      "words": 956,
-      "minutes": 6,
-      "full_text_in_feed": true,
-      "score": 3.7,
-      "matched": [
-        "claude",
-        "anthropic",
-        "openai"
       ],
       "done": false
     },
@@ -214,7 +232,7 @@
       "words": 2251,
       "minutes": 14,
       "full_text_in_feed": true,
-      "score": 2.3,
+      "score": 1.8,
       "matched": [
         "agents",
         "open source"
@@ -231,7 +249,7 @@
       "words": 1179,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 1.4,
+      "score": 0.9,
       "matched": [
         "anthropic"
       ],
@@ -247,7 +265,7 @@
       "words": 338,
       "minutes": 2,
       "full_text_in_feed": false,
-      "score": 1.4,
+      "score": 0.9,
       "matched": [
         "claude"
       ],
@@ -263,7 +281,7 @@
       "words": 137,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 1.3,
+      "score": 0.8,
       "matched": [
         "anthropic",
         "openai"
@@ -280,7 +298,7 @@
       "words": 739,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 0.6,
+      "score": 0.1,
       "matched": [
         "jobs"
       ],
@@ -296,7 +314,7 @@
       "words": 117,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.1,
+      "score": -0.6,
       "matched": [
         "reasoning"
       ],
@@ -312,7 +330,7 @@
       "words": 119,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.1,
+      "score": -0.6,
       "matched": [
         "agents"
       ],
@@ -328,7 +346,7 @@
       "words": 220,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.1,
+      "score": -0.6,
       "matched": [
         "anthropic"
       ],
@@ -344,21 +362,7 @@
       "words": 1850,
       "minutes": 12,
       "full_text_in_feed": true,
-      "score": -1.0,
-      "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "source": "Simon Willison's Weblog: Entries",
-      "author": "",
-      "published": "2026-12-09T04:01:29+00:00",
-      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server)…",
-      "words": 834,
-      "minutes": 5,
-      "full_text_in_feed": true,
-      "score": -2.0,
+      "score": -1.5,
       "matched": [],
       "done": false
     }
