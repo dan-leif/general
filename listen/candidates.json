@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T01:59+00:00",
+  "generated": "2026-12-15T07:45+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 10046,
       "minutes": 63,
       "full_text_in_feed": true,
-      "score": 36.1,
+      "score": 35.4,
       "matched": [
         "ai safety",
         "alignment",
@@ -25,6 +25,27 @@
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2026-12-15T07:03:53+00:00",
+      "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "words": 8925,
+      "minutes": 56,
+      "full_text_in_feed": true,
+      "score": 32.0,
+      "matched": [
+        "alignment",
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "frontier model"
       ],
       "done": false
     },
@@ -38,7 +59,7 @@
       "words": 8594,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 30.0,
+      "score": 29.4,
       "matched": [
         "alignment",
         "agents",
@@ -50,65 +71,22 @@
       "done": false
     },
     {
-      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-12-09T12:07:44+00:00",
-      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-      "words": 8941,
-      "minutes": 56,
-      "full_text_in_feed": true,
-      "score": 27.7,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "Will Douglas Heaven",
-      "published": "2026-12-07T11:21:08+00:00",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that…",
-      "words": 2421,
+      "url": "https://www.hyperdimensional.co/p/is-insurance-the-answer",
+      "title": "Is Insurance the Answer?",
+      "source": "Hyperdimensional",
+      "author": "Dean W. Ball",
+      "published": "2026-12-14T21:30:44+00:00",
+      "summary": "An old idea for a new problem",
+      "words": 2322,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 26.7,
+      "score": 21.8,
       "matched": [
         "ai safety",
         "alignment",
         "agents",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.interconnects.ai/p/rsis-human-factors",
-      "title": "RSI's human factors",
-      "source": "Interconnects AI",
-      "author": "Nathan Lambert",
-      "published": "2026-12-07T22:01:39+00:00",
-      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
-      "words": 1434,
-      "minutes": 9,
-      "full_text_in_feed": true,
-      "score": 13.9,
-      "matched": [
-        "ai safety",
-        "agents",
-        "claude",
-        "anthropic",
         "openai",
-        "frontier model"
+        "regulation"
       ],
       "done": false
     },
@@ -122,7 +100,7 @@
       "words": 1500,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 12.8,
+      "score": 12.1,
       "matched": [
         "agents",
         "claude",
@@ -142,7 +120,7 @@
       "words": 2978,
       "minutes": 19,
       "full_text_in_feed": true,
-      "score": 7.9,
+      "score": 7.3,
       "matched": [
         "claude",
         "anthropic",
@@ -157,32 +135,14 @@
       "author": "",
       "published": "2026-12-13T22:16:51+00:00",
       "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and…",
-      "words": 1542,
+      "words": 1526,
       "minutes": 10,
       "full_text_in_feed": true,
-      "score": 6.9,
+      "score": 6.3,
       "matched": [
         "claude",
         "openai",
         "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "James O'Donnell",
-      "published": "2026-12-07T18:28:21+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is…",
-      "words": 813,
-      "minutes": 5,
-      "full_text_in_feed": true,
-      "score": 6.8,
-      "matched": [
-        "claude",
-        "anthropic",
-        "openai"
       ],
       "done": false
     },
@@ -196,7 +156,7 @@
       "words": 445,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": 6.6,
+      "score": 6.0,
       "matched": [
         "agents",
         "anthropic",
@@ -205,20 +165,70 @@
       "done": false
     },
     {
-      "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
-      "title": "Testing The Multiple Stage Fallacy",
-      "source": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "published": "2026-12-07T23:50:02+00:00",
-      "summary": "...",
-      "words": 3572,
-      "minutes": 22,
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "source": "Interconnects AI",
+      "author": "Florian Brand",
+      "published": "2026-12-14T13:46:03+00:00",
+      "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+      "words": 1392,
+      "minutes": 9,
       "full_text_in_feed": true,
-      "score": 6.0,
+      "score": 5.6,
       "matched": [
         "ai safety",
-        "claude",
-        "reasoning"
+        "regulation",
+        "reasoning",
+        "open source"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "source": "AI - Ars Technica",
+      "author": "Ryan Whitwam",
+      "published": "2026-12-14T17:00:04+00:00",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "words": 204,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": 3.7,
+      "matched": [
+        "agents",
+        "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+      "title": "The AI clone economy",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "James O'Donnell",
+      "published": "2026-12-14T18:07:49+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor…",
+      "words": 922,
+      "minutes": 6,
+      "full_text_in_feed": true,
+      "score": 2.7,
+      "matched": [
+        "alignment"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+      "title": "Why dim software factories are the way forward",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Tariq Shaukat",
+      "published": "2026-12-11T18:23:07+00:00",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992…",
+      "words": 962,
+      "minutes": 6,
+      "full_text_in_feed": true,
+      "score": 2.2,
+      "matched": [
+        "agents"
       ],
       "done": false
     },
@@ -232,10 +242,26 @@
       "words": 2251,
       "minutes": 14,
       "full_text_in_feed": true,
-      "score": 1.8,
+      "score": 1.1,
       "matched": [
         "agents",
         "open source"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who",
+      "title": "📈 Monday data: How is AI changing who gets a first interview?",
+      "source": "Exponential View",
+      "author": "Nathan Warren",
+      "published": "2026-12-14T13:41:55+00:00",
+      "summary": "The humble referral is back in business",
+      "words": 30,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": 0.6,
+      "matched": [
+        "jobs"
       ],
       "done": false
     },
@@ -249,43 +275,24 @@
       "words": 1179,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 0.9,
+      "score": 0.3,
       "matched": [
         "anthropic"
       ],
       "done": false
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "source": "Simon Willison's Weblog: Entries",
-      "author": "",
-      "published": "2026-12-07T21:46:56+00:00",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades…",
-      "words": 338,
-      "minutes": 2,
-      "full_text_in_feed": false,
-      "score": 0.9,
-      "matched": [
-        "claude"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/monday-data-7-dec-2026",
-      "title": "📈 Monday data: AI revenue hits $372 billion",
-      "source": "Exponential View",
-      "author": "",
-      "published": "2026-12-07T15:40:04+00:00",
-      "summary": "Plus: AI labs’ hiring priorities & vulnpocalypse",
-      "words": 137,
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "source": "AI - Ars Technica",
+      "author": "Ashley Belanger",
+      "published": "2026-12-14T12:00:59+00:00",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "words": 148,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 0.8,
-      "matched": [
-        "anthropic",
-        "openai"
-      ],
+      "score": -0.4,
+      "matched": [],
       "done": false
     },
     {
@@ -298,7 +305,7 @@
       "words": 739,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 0.1,
+      "score": -0.6,
       "matched": [
         "jobs"
       ],
@@ -314,41 +321,9 @@
       "words": 117,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.6,
+      "score": -1.2,
       "matched": [
         "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "source": "AI - Ars Technica",
-      "author": "Dan Goodin",
-      "published": "2026-12-08T19:44:47+00:00",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "words": 119,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -0.6,
-      "matched": [
-        "agents"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "source": "AI - Ars Technica",
-      "author": "Ashley Belanger",
-      "published": "2026-12-08T19:22:29+00:00",
-      "summary": "NYT wants all Grok models trained on its articles destroyed.",
-      "words": 220,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -0.6,
-      "matched": [
-        "anthropic"
       ],
       "done": false
     },
@@ -362,7 +337,21 @@
       "words": 1850,
       "minutes": 12,
       "full_text_in_feed": true,
-      "score": -1.5,
+      "score": -2.1,
+      "matched": [],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
+      "title": "Three Experiences I Didn’t Learn Anything From",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-09T22:01:26+00:00",
+      "summary": "And one exception to each",
+      "words": 1582,
+      "minutes": 10,
+      "full_text_in_feed": true,
+      "score": -2.7,
       "matched": [],
       "done": false
     }
