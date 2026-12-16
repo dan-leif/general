@@ -1,12 +1,29 @@
 {
-  "generated": "2026-12-15T07:45+00:00",
+  "generated": "2026-12-16T04:47+00:00",
   "feeds_checked": 14,
-  "errors": [
-    "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
-    "https://thezvi.substack.com/feed: HTTP Error 403: Forbidden",
-    "https://garymarcus.substack.com/feed: HTTP Error 403: Forbidden"
-  ],
+  "errors": [],
   "items": [
+    {
+      "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+      "title": "Alignment: Fake It Until You Make It",
+      "source": "Don't Worry About the Vase",
+      "author": "Zvi Mowshowitz",
+      "published": "2026-12-12T17:30:39+00:00",
+      "summary": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors.",
+      "words": 12593,
+      "minutes": 79,
+      "full_text_in_feed": true,
+      "score": 41.3,
+      "matched": [
+        "ai safety",
+        "alignment",
+        "agents",
+        "claude",
+        "anthropic",
+        "openai"
+      ],
+      "done": false
+    },
     {
       "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
@@ -17,7 +34,7 @@
       "words": 10046,
       "minutes": 63,
       "full_text_in_feed": true,
-      "score": 35.4,
+      "score": 35.0,
       "matched": [
         "ai safety",
         "alignment",
@@ -25,6 +42,27 @@
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+      "title": "Risk Rises For Anthropic’s Model 7",
+      "source": "Don't Worry About the Vase",
+      "author": "Zvi Mowshowitz",
+      "published": "2026-12-13T13:31:37+00:00",
+      "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
+      "words": 8703,
+      "minutes": 54,
+      "full_text_in_feed": true,
+      "score": 31.7,
+      "matched": [
+        "alignment",
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "frontier model"
       ],
       "done": false
     },
@@ -38,7 +76,7 @@
       "words": 8925,
       "minutes": 56,
       "full_text_in_feed": true,
-      "score": 32.0,
+      "score": 31.5,
       "matched": [
         "alignment",
         "agents",
@@ -59,10 +97,31 @@
       "words": 8594,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 29.4,
+      "score": 28.9,
       "matched": [
         "alignment",
         "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "frontier model"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+      "title": "AI #198: Introduction to Cryptography",
+      "source": "Don't Worry About the Vase",
+      "author": "Zvi Mowshowitz",
+      "published": "2026-12-10T14:38:07+00:00",
+      "summary": "In case you are wondering why I’m posting every day, or why I’m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, which was accurate for three hours before the",
+      "words": 12620,
+      "minutes": 79,
+      "full_text_in_feed": true,
+      "score": 26.2,
+      "matched": [
+        "ai safety",
+        "alignment",
         "claude",
         "anthropic",
         "openai",
@@ -80,7 +139,7 @@
       "words": 2322,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 21.8,
+      "score": 21.3,
       "matched": [
         "ai safety",
         "alignment",
@@ -100,13 +159,31 @@
       "words": 1500,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 12.1,
+      "score": 11.7,
       "matched": [
         "agents",
         "claude",
         "anthropic",
         "openai",
         "regulation"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Pulkit Agrawal",
+      "published": "2026-12-15T08:24:23+00:00",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be…",
+      "words": 1143,
+      "minutes": 7,
+      "full_text_in_feed": true,
+      "score": 7.6,
+      "matched": [
+        "anthropic",
+        "openai",
+        "frontier model"
       ],
       "done": false
     },
@@ -120,7 +197,7 @@
       "words": 2978,
       "minutes": 19,
       "full_text_in_feed": true,
-      "score": 7.3,
+      "score": 6.9,
       "matched": [
         "claude",
         "anthropic",
@@ -138,7 +215,7 @@
       "words": 1526,
       "minutes": 10,
       "full_text_in_feed": true,
-      "score": 6.3,
+      "score": 5.9,
       "matched": [
         "claude",
         "openai",
@@ -156,7 +233,7 @@
       "words": 445,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": 6.0,
+      "score": 5.6,
       "matched": [
         "agents",
         "anthropic",
@@ -174,7 +251,7 @@
       "words": 1392,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 5.6,
+      "score": 5.2,
       "matched": [
         "ai safety",
         "regulation",
@@ -193,7 +270,7 @@
       "words": 204,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 3.7,
+      "score": 3.3,
       "matched": [
         "agents",
         "openai"
@@ -202,7 +279,7 @@
     },
     {
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
-      "title": "The AI clone economy",
+      "title": "We might be easier to clone than we think",
       "source": "Artificial intelligence – MIT Technology Review",
       "author": "James O'Donnell",
       "published": "2026-12-14T18:07:49+00:00",
@@ -210,25 +287,9 @@
       "words": 922,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 2.7,
+      "score": 2.3,
       "matched": [
         "alignment"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
-      "title": "Why dim software factories are the way forward",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "Tariq Shaukat",
-      "published": "2026-12-11T18:23:07+00:00",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992…",
-      "words": 962,
-      "minutes": 6,
-      "full_text_in_feed": true,
-      "score": 2.2,
-      "matched": [
-        "agents"
       ],
       "done": false
     },
@@ -242,7 +303,7 @@
       "words": 2251,
       "minutes": 14,
       "full_text_in_feed": true,
-      "score": 1.1,
+      "score": 0.7,
       "matched": [
         "agents",
         "open source"
@@ -259,10 +320,24 @@
       "words": 30,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 0.6,
+      "score": 0.2,
       "matched": [
         "jobs"
       ],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
+      "title": "Why Catholic Conversions In Tech?",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-16T02:03:33+00:00",
+      "summary": "...",
+      "words": 2,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -0.1,
+      "matched": [],
       "done": false
     },
     {
@@ -275,83 +350,23 @@
       "words": 1179,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 0.3,
+      "score": -0.1,
       "matched": [
         "anthropic"
       ],
       "done": false
     },
     {
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "source": "AI - Ars Technica",
-      "author": "Ashley Belanger",
-      "published": "2026-12-14T12:00:59+00:00",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "words": 148,
+      "author": "Jeremy Hsu",
+      "published": "2026-12-15T18:49:20+00:00",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "words": 175,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.4,
-      "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes",
-      "title": "🔥 The bad news years of artificial intelligence",
-      "source": "Exponential View",
-      "author": "Azeem Azhar",
-      "published": "2026-12-12T05:14:27+00:00",
-      "summary": "AI's harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.",
-      "words": 739,
-      "minutes": 5,
-      "full_text_in_feed": true,
-      "score": -0.6,
-      "matched": [
-        "jobs"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "source": "AI - Ars Technica",
-      "author": "Scharon Harding",
-      "published": "2026-12-10T19:48:22+00:00",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "words": 117,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -1.2,
-      "matched": [
-        "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
-      "title": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
-      "source": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "published": "2026-12-11T01:31:38+00:00",
-      "summary": "...",
-      "words": 1850,
-      "minutes": 12,
-      "full_text_in_feed": true,
-      "score": -2.1,
-      "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
-      "title": "Three Experiences I Didn’t Learn Anything From",
-      "source": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "published": "2026-12-09T22:01:26+00:00",
-      "summary": "And one exception to each",
-      "words": 1582,
-      "minutes": 10,
-      "full_text_in_feed": true,
-      "score": -2.7,
+      "score": -0.2,
       "matched": [],
       "done": false
     }
