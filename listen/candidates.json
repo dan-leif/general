@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:57+00:00",
+  "generated": "2026-12-17T16:41+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 10046,
       "minutes": 63,
       "full_text_in_feed": true,
-      "score": 34.7,
+      "score": 34.2,
       "matched": [
         "ai safety",
         "alignment",
@@ -38,7 +38,7 @@
       "words": 8925,
       "minutes": 56,
       "full_text_in_feed": true,
-      "score": 31.2,
+      "score": 30.8,
       "matched": [
         "alignment",
         "agents",
@@ -50,16 +50,16 @@
       "done": false
     },
     {
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
       "source": "Latent Space",
       "author": "swyx .ai",
-      "published": "2026-12-12T01:57:00+00:00",
-      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-      "words": 8594,
-      "minutes": 54,
+      "published": "2026-12-17T08:45:17+00:00",
+      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "words": 10109,
+      "minutes": 63,
       "full_text_in_feed": true,
-      "score": 28.6,
+      "score": 29.8,
       "matched": [
         "alignment",
         "agents",
@@ -80,11 +80,32 @@
       "words": 2322,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 21.0,
+      "score": 20.6,
       "matched": [
         "ai safety",
         "alignment",
         "agents",
+        "openai",
+        "regulation"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Michelle Kim",
+      "published": "2026-12-17T09:40:09+00:00",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a…",
+      "words": 1749,
+      "minutes": 11,
+      "full_text_in_feed": true,
+      "score": 19.9,
+      "matched": [
+        "ai safety",
+        "agents",
+        "claude",
+        "anthropic",
         "openai",
         "regulation"
       ],
@@ -100,12 +121,31 @@
       "words": 943,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 9.9,
+      "score": 9.4,
       "matched": [
         "agents",
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "source": "AI - Ars Technica",
+      "author": "Samuel Axon",
+      "published": "2026-12-17T12:00:05+00:00",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "words": 173,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": 6.9,
+      "matched": [
+        "anthropic",
+        "openai",
+        "economics",
+        "open source"
       ],
       "done": false
     },
@@ -119,29 +159,11 @@
       "words": 1143,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 7.3,
+      "score": 6.8,
       "matched": [
         "anthropic",
         "openai",
         "frontier model"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
-      "title": "The AI encryption scare, explained with a minimum of math and jargon",
-      "source": "Understanding AI",
-      "author": "Kai Williams",
-      "published": "2026-12-09T21:45:40+00:00",
-      "summary": "Public-key cryptography is the foundation of the Internet, and AI might break it.",
-      "words": 2978,
-      "minutes": 19,
-      "full_text_in_feed": true,
-      "score": 6.5,
-      "matched": [
-        "claude",
-        "anthropic",
-        "openai"
       ],
       "done": false
     },
@@ -155,7 +177,7 @@
       "words": 148,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 6.0,
+      "score": 5.5,
       "matched": [
         "anthropic",
         "openai"
@@ -172,7 +194,7 @@
       "words": 1526,
       "minutes": 10,
       "full_text_in_feed": true,
-      "score": 5.5,
+      "score": 5.1,
       "matched": [
         "claude",
         "openai",
@@ -190,7 +212,7 @@
       "words": 445,
       "minutes": 3,
       "full_text_in_feed": true,
-      "score": 5.3,
+      "score": 4.8,
       "matched": [
         "agents",
         "anthropic",
@@ -208,7 +230,7 @@
       "words": 1392,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 4.9,
+      "score": 4.4,
       "matched": [
         "ai safety",
         "regulation",
@@ -227,26 +249,10 @@
       "words": 204,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 2.9,
+      "score": 2.5,
       "matched": [
         "agents",
         "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
-      "title": "We might be easier to clone than we think",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "James O'Donnell",
-      "published": "2026-12-14T18:07:49+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor…",
-      "words": 922,
-      "minutes": 6,
-      "full_text_in_feed": true,
-      "score": 2.0,
-      "matched": [
-        "alignment"
       ],
       "done": false
     },
@@ -260,7 +266,7 @@
       "words": 2251,
       "minutes": 14,
       "full_text_in_feed": true,
-      "score": 0.4,
+      "score": -0.0,
       "matched": [
         "agents",
         "open source"
@@ -268,16 +274,16 @@
       "done": false
     },
     {
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "source": "AI - Ars Technica",
-      "author": "Ashley Belanger",
-      "published": "2026-12-16T17:49:10+00:00",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "words": 121,
+      "url": "https://www.astralcodexten.com/p/supplements-ive-stuck-with",
+      "title": "Supplements I’ve Stuck With",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-17T01:58:39+00:00",
+      "summary": "...",
+      "words": 2,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.0,
+      "score": -0.3,
       "matched": [],
       "done": false
     },
@@ -291,7 +297,7 @@
       "words": 270,
       "minutes": 2,
       "full_text_in_feed": false,
-      "score": -0.1,
+      "score": -0.6,
       "matched": [],
       "done": false
     },
@@ -305,7 +311,7 @@
       "words": 30,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.1,
+      "score": -0.6,
       "matched": [
         "jobs"
       ],
@@ -321,7 +327,7 @@
       "words": 2,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.4,
+      "score": -0.8,
       "matched": [],
       "done": false
     },
@@ -335,7 +341,7 @@
       "words": 1179,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": -0.4,
+      "score": -0.9,
       "matched": [
         "anthropic"
       ],
@@ -351,7 +357,7 @@
       "words": 861,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": -0.7,
+      "score": -1.1,
       "matched": [],
       "done": false
     }
