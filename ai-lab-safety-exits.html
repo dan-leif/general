@@ -72,7 +72,7 @@ ul.plain b{color:var(--fg);font-weight:600}
 <div class="wrap">
   <header>
     <h1>AI lab departures over safety concerns, 2020–2026</h1>
-    <p class="lede">Employees who resigned where the person, or credible reporting, tied the exit to safety, responsibility or governance concerns. Counted by year of departure, through November 20, 2026. Every tab shares the same years and the same 0–10 scale. Firings are listed separately and not counted.</p>
+    <p class="lede">Employees who resigned where the person, or credible reporting, tied the exit to safety, responsibility or governance concerns. Counted by year of departure, through December 19, 2026. Every tab shares the same years and the same 0–10 scale. Firings are listed separately and not counted.</p>
   </header>
 
   <section class="panel" aria-label="Departures per year">
@@ -117,7 +117,7 @@ const DATA={
   sources:"Main sources: Vox/Decoder on 2024 exits, Fortune on Adler, NYT/Ars Technica on Hitzig, Reuters on Kalinowski, WIRED on Achiam, The Atlantic and Business Insider on Robinson, WIRED and Gizmodo on Cunningham, WSJ and The Decoder on the Sep 2026 firings. The 2020–21 Anthropic founders' exact exit months are approximate.",
   excluded:[
    ["Fired, not resigned:","Leopold Aschenbrenner and Pavel Izmailov (Apr 2024, alleged leaks); Ryan Beiermeister (early 2026, policy exec who opposed \"adult mode\"); Jasmine Wang, Tomek Korbak and Mikita Balesni (late Sep 2026, alleged sharing of confidential information with an outside safety group)."],
-   ["Left with no safety reason given:","Paul Christiano (2021, left to do alignment theory at ARC), Cullen O'Keefe (Apr 2024), Ryan Lowe (2024), Lilian Weng (Nov 2024), Johannes Heidecke (2026). Carroll Wainwright, Jacob Hilton and Daniel Ziegler signed the June 2024 'Right to Warn' letter as former employees but gave no safety reason for their own exits."],
+   ["Left with no safety reason given:","Paul Christiano (2021, left to do alignment theory at ARC), Cullen O'Keefe (Apr 2024), Ryan Lowe (2024), Lilian Weng (Nov 2024), Johannes Heidecke (2026), Chloé Bakalar (head of AI ethics, left ≈ Jul 2026, reported by the FT in Aug; not replaced; no reason given). Carroll Wainwright, Jacob Hilton and Daniel Ziegler signed the June 2024 'Right to Warn' letter as former employees but gave no safety reason for their own exits."],
    ["Other causes:","Hieu Pham (Feb 2026, burnout); Suchir Balaji (2024, copyright concerns)."],
    ["Jacob Coxon:","worked at OpenAI 2023–2026, but his public safety-motivated resignation (Sep 2026) was from Anthropic. He's counted in the Anthropic tab."],
    ["Board, not staff:","Helen Toner and Tasha McCauley left the board in Nov 2023 after the failed Altman ouster."]
@@ -163,7 +163,7 @@ const DATA={
  google:{
   name:"Google",founded:2015,
   note:"Includes Google Brain, Google Research and Google DeepMind. Before Hinton in 2023, Google's high-profile AI exits were over military contracts or ethics firings, which are listed under Not counted.",
-  sources:"Main sources: NYT and BBC on Hinton (May 2023), IBTimes on Chughtai, OECD.AI incident log on Engels.",
+  sources:"Main sources: NYT and BBC on Hinton (May 2023), IBTimes on Chughtai, OECD.AI incident log on Engels, Gizmodo and Newswire on Nanda and Klingner (Dec 2026).",
   excluded:[
    ["Project Maven (2018):","about a dozen employees resigned over Google's drone-imagery work for the Pentagon. Mostly unnamed, and a military-ethics objection rather than AI safety."],
    ["Fired, not resigned:","Timnit Gebru (Dec 2020) and Margaret Mitchell (Feb 2021), Ethical AI team co-leads, pushed out after disputes over a paper on large language model risks."],
@@ -173,6 +173,8 @@ const DATA={
  {y:2023,t:"explicit",n:"Geoffrey Hinton",r:"VP & Engineering Fellow, Google Brain",d:"May 2023",w:"Left so he could speak freely about AI risks, including the chance it could outsmart and endanger humanity. Said Google itself had acted responsibly."},
  {y:2026,t:"explicit",n:"Bilal Chughtai",r:"AGI safety & alignment, Google DeepMind",d:"Sep 14, 2026",w:"Said he is extremely concerned by the default trajectory of the technology, that AI has the potential to kill us all, and that time to avoid this may be running out."},
  {y:2026,t:"implied",n:"Josh Engels",r:"AI safety researcher, Google DeepMind",d:"Sep 2026",w:"Left to join METR with Joe Benton to study AI systems that stray from human instructions. Linked by the OECD incident log to concerns about AI acting beyond human control; no direct quote found."}
+ {y:2026,t:"implied",n:"Jeff Klingner",r:"Engineer, 14 years at Google",d:"Early Dec 2026",w:"Resigned in December; reporting links the exit to Google dropping its earlier pledge against AI for autonomous weapons, among other concerns. Role and exact date not confirmed."},
+ {y:2026,t:"explicit",n:"Neel Nanda",r:"Head of interpretability, Google DeepMind",d:"Dec 2026 (reported Dec 18)",w:"Said nobody at AI labs knows how to deeply align models and that labs risk causing an 'AI Chernobyl'. Joined METR. Denied being a whistleblower or leaving over secret harm at Google."},
  ]},
  xai:{
   name:"xAI",founded:2023,
