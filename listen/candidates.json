@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T15:43+00:00",
+  "generated": "2026-12-21T19:51+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 9073,
       "minutes": 57,
       "full_text_in_feed": true,
-      "score": 32.3,
+      "score": 31.7,
       "matched": [
         "alignment",
         "agents",
@@ -38,7 +38,7 @@
       "words": 9043,
       "minutes": 57,
       "full_text_in_feed": true,
-      "score": 30.7,
+      "score": 30.2,
       "matched": [
         "alignment",
         "agents",
@@ -59,7 +59,7 @@
       "words": 8925,
       "minutes": 56,
       "full_text_in_feed": true,
-      "score": 29.3,
+      "score": 28.7,
       "matched": [
         "alignment",
         "agents",
@@ -80,7 +80,7 @@
       "words": 2630,
       "minutes": 16,
       "full_text_in_feed": true,
-      "score": 24.5,
+      "score": 23.9,
       "matched": [
         "ai safety",
         "agents",
@@ -101,7 +101,7 @@
       "words": 2322,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 19.1,
+      "score": 18.5,
       "matched": [
         "ai safety",
         "alignment",
@@ -121,7 +121,7 @@
       "words": 1749,
       "minutes": 11,
       "full_text_in_feed": true,
-      "score": 18.4,
+      "score": 17.8,
       "matched": [
         "ai safety",
         "agents",
@@ -129,6 +129,27 @@
         "anthropic",
         "openai",
         "regulation"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "title": "Machines I Built in My Sleep",
+      "source": "One Useful Thing",
+      "author": "Ethan Mollick",
+      "published": "2026-12-21T19:38:51+00:00",
+      "summary": "Led by Opus 5.6, things are changing fast",
+      "words": 2851,
+      "minutes": 18,
+      "full_text_in_feed": true,
+      "score": 17.0,
+      "matched": [
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "regulation",
+        "jobs"
       ],
       "done": false
     },
@@ -142,7 +163,7 @@
       "words": 183,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 15.0,
+      "score": 14.4,
       "matched": [
         "agents",
         "claude",
@@ -160,7 +181,7 @@
       "words": 161,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 8.6,
+      "score": 8.0,
       "matched": [
         "openai"
       ],
@@ -176,7 +197,7 @@
       "words": 943,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": 8.0,
+      "score": 7.4,
       "matched": [
         "agents",
         "claude",
@@ -195,29 +216,10 @@
       "words": 632,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": 5.8,
+      "score": 5.2,
       "matched": [
         "agents",
         "anthropic"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "source": "AI - Ars Technica",
-      "author": "Samuel Axon",
-      "published": "2026-12-17T12:00:05+00:00",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "words": 173,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": 5.4,
-      "matched": [
-        "anthropic",
-        "openai",
-        "economics",
-        "open source"
       ],
       "done": false
     },
@@ -231,7 +233,7 @@
       "words": 1143,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 5.3,
+      "score": 4.8,
       "matched": [
         "anthropic",
         "openai",
@@ -240,38 +242,20 @@
       "done": false
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "source": "Simon Willison's Weblog: Entries",
-      "author": "",
-      "published": "2026-12-13T22:16:51+00:00",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and…",
-      "words": 1526,
-      "minutes": 10,
-      "full_text_in_feed": true,
-      "score": 3.6,
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "source": "AI - Ars Technica",
+      "author": "Samuel Axon",
+      "published": "2026-12-17T12:00:05+00:00",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "words": 173,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": 4.8,
       "matched": [
-        "claude",
+        "anthropic",
         "openai",
-        "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-      "source": "Interconnects AI",
-      "author": "Florian Brand",
-      "published": "2026-12-14T13:46:03+00:00",
-      "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
-      "words": 1392,
-      "minutes": 9,
-      "full_text_in_feed": true,
-      "score": 3.0,
-      "matched": [
-        "ai safety",
-        "regulation",
-        "reasoning",
+        "economics",
         "open source"
       ],
       "done": false
@@ -286,10 +270,26 @@
       "words": 797,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 3.0,
+      "score": 2.4,
       "matched": [
         "ai safety",
         "jobs"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/monday-data-exponential-quiz",
+      "title": "📈 How long would last year take today?",
+      "source": "Exponential View",
+      "author": "Hannah Petrovic",
+      "published": "2026-12-21T12:06:04+00:00",
+      "summary": "An exponential quiz for the shortest day of the year",
+      "words": 367,
+      "minutes": 2,
+      "full_text_in_feed": false,
+      "score": 1.8,
+      "matched": [
+        "agents"
       ],
       "done": false
     },
@@ -303,7 +303,7 @@
       "words": 1419,
       "minutes": 9,
       "full_text_in_feed": true,
-      "score": 1.4,
+      "score": 0.8,
       "matched": [
         "reasoning"
       ],
@@ -319,7 +319,7 @@
       "words": 853,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 0.1,
+      "score": -0.5,
       "matched": [
         "jobs"
       ],
@@ -335,7 +335,7 @@
       "words": 2,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.4,
+      "score": -1.9,
       "matched": [],
       "done": false
     },
@@ -349,21 +349,21 @@
       "words": 2,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.8,
+      "score": -2.4,
       "matched": [],
       "done": false
     },
     {
-      "url": "https://www.exponentialview.co/p/the-cyber-siren",
-      "title": "🚨 The cyber siren",
-      "source": "Exponential View",
-      "author": "Azeem Azhar",
-      "published": "2026-12-16T13:20:01+00:00",
-      "summary": "Day 2 after a major intrusion worries me",
-      "words": 270,
-      "minutes": 2,
-      "full_text_in_feed": false,
-      "score": -2.0,
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "source": "Interconnects AI",
+      "author": "Nathan Lambert",
+      "published": "2026-12-15T12:02:51+00:00",
+      "summary": "+ a constant acceleration in local model adoption across 2026.",
+      "words": 861,
+      "minutes": 5,
+      "full_text_in_feed": true,
+      "score": -3.2,
       "matched": [],
       "done": false
     }
