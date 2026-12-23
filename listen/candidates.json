@@ -1,7 +1,11 @@
 {
-  "generated": "2026-12-22T17:36+00:00",
+  "generated": "2026-12-23T17:25+00:00",
   "feeds_checked": 14,
-  "errors": [],
+  "errors": [
+    "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
+    "https://thezvi.substack.com/feed: HTTP Error 403: Forbidden",
+    "https://garymarcus.substack.com/feed: HTTP Error 403: Forbidden"
+  ],
   "items": [
     {
       "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
@@ -13,28 +17,7 @@
       "words": 11630,
       "minutes": 73,
       "full_text_in_feed": true,
-      "score": 43.7,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
-      "title": "AI #199: Lighting a Fire",
-      "source": "Don't Worry About the Vase",
-      "author": "Zvi Mowshowitz",
-      "published": "2026-12-17T13:57:00+00:00",
-      "summary": "The pace of AI developments continues to accelerate.",
-      "words": 16261,
-      "minutes": 102,
-      "full_text_in_feed": true,
-      "score": 37.4,
+      "score": 43.2,
       "matched": [
         "ai safety",
         "alignment",
@@ -55,7 +38,7 @@
       "words": 9073,
       "minutes": 57,
       "full_text_in_feed": true,
-      "score": 31.3,
+      "score": 30.8,
       "matched": [
         "alignment",
         "agents",
@@ -63,27 +46,6 @@
         "anthropic",
         "openai",
         "frontier model"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-      "title": "Trying to Avoid RSI and Misalignment",
-      "source": "Don't Worry About the Vase",
-      "author": "Zvi Mowshowitz",
-      "published": "2026-12-19T15:49:08+00:00",
-      "summary": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive self-improvement.’",
-      "words": 7821,
-      "minutes": 49,
-      "full_text_in_feed": true,
-      "score": 30.5,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
       ],
       "done": false
     },
@@ -97,7 +59,7 @@
       "words": 9043,
       "minutes": 57,
       "full_text_in_feed": true,
-      "score": 29.7,
+      "score": 29.2,
       "matched": [
         "alignment",
         "agents",
@@ -105,27 +67,6 @@
         "anthropic",
         "openai",
         "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
-      "title": "State Attorneys General Sue to Halt AI R&D",
-      "source": "Don't Worry About the Vase",
-      "author": "Zvi Mowshowitz",
-      "published": "2026-12-18T22:36:35+00:00",
-      "summary": "The attorneys general have a point.",
-      "words": 10836,
-      "minutes": 68,
-      "full_text_in_feed": true,
-      "score": 28.1,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "anthropic",
-        "openai",
-        "frontier model"
       ],
       "done": false
     },
@@ -139,7 +80,7 @@
       "words": 2630,
       "minutes": 16,
       "full_text_in_feed": true,
-      "score": 23.4,
+      "score": 22.9,
       "matched": [
         "ai safety",
         "agents",
@@ -160,7 +101,7 @@
       "words": 1052,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 20.6,
+      "score": 20.1,
       "matched": [
         "claude",
         "anthropic",
@@ -178,7 +119,7 @@
       "words": 1749,
       "minutes": 11,
       "full_text_in_feed": true,
-      "score": 17.3,
+      "score": 16.8,
       "matched": [
         "ai safety",
         "agents",
@@ -199,7 +140,7 @@
       "words": 2853,
       "minutes": 18,
       "full_text_in_feed": true,
-      "score": 16.5,
+      "score": 16.0,
       "matched": [
         "agents",
         "claude",
@@ -220,7 +161,7 @@
       "words": 183,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 14.0,
+      "score": 13.5,
       "matched": [
         "agents",
         "claude",
@@ -238,7 +179,7 @@
       "words": 161,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 7.6,
+      "score": 7.1,
       "matched": [
         "openai"
       ],
@@ -251,50 +192,13 @@
       "author": "James O'Donnell",
       "published": "2026-12-21T19:26:41+00:00",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes…",
-      "words": 1016,
-      "minutes": 6,
+      "words": 1090,
+      "minutes": 7,
       "full_text_in_feed": true,
-      "score": 7.5,
+      "score": 7.0,
       "matched": [
         "claude",
         "anthropic"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "Amit Katwala",
-      "published": "2026-12-16T14:00:00+00:00",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet…",
-      "words": 943,
-      "minutes": 6,
-      "full_text_in_feed": true,
-      "score": 6.9,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
-      "title": "Nine predictions for 2027 from a generative AI realist",
-      "source": "Marcus on AI",
-      "author": "Gary Marcus",
-      "published": "2026-12-20T23:22:10+00:00",
-      "summary": "And a review of last year’s predictions",
-      "words": 423,
-      "minutes": 3,
-      "full_text_in_feed": true,
-      "score": 5.1,
-      "matched": [
-        "claude",
-        "anthropic",
-        "openai"
       ],
       "done": false
     },
@@ -308,10 +212,26 @@
       "words": 632,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": 4.7,
+      "score": 4.2,
       "matched": [
         "agents",
         "anthropic"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Lillian Perlmutter, James O'Donnell",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in…",
+      "words": 3663,
+      "minutes": 23,
+      "full_text_in_feed": true,
+      "score": 4.0,
+      "matched": [
+        "agents"
       ],
       "done": false
     },
@@ -325,28 +245,12 @@
       "words": 173,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": 4.4,
+      "score": 3.9,
       "matched": [
         "anthropic",
         "openai",
         "economics",
         "open source"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
-      "title": "Pay me nine figures and nobody gets hurt",
-      "source": "Marcus on AI",
-      "author": "Gary Marcus",
-      "published": "2026-12-21T15:38:48+00:00",
-      "summary": "Greed, out in the open",
-      "words": 101,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": 3.5,
-      "matched": [
-        "anthropic"
       ],
       "done": false
     },
@@ -360,7 +264,7 @@
       "words": 797,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 2.0,
+      "score": 1.5,
       "matched": [
         "ai safety",
         "jobs"
@@ -368,20 +272,79 @@
       "done": false
     },
     {
-      "url": "https://garymarcus.substack.com/p/how-bad-might-things-get",
-      "title": "How bad might things get?",
-      "source": "Marcus on AI",
-      "author": "Gary Marcus",
-      "published": "2026-12-22T14:52:47+00:00",
-      "summary": "Answering a question from one of my heroes",
-      "words": 834,
-      "minutes": 5,
-      "full_text_in_feed": true,
-      "score": 1.9,
+      "url": "https://www.exponentialview.co/p/monday-data-exponential-quiz",
+      "title": "📈 How long would last year take today?",
+      "source": "Exponential View",
+      "author": "Hannah Petrovic",
+      "published": "2026-12-21T12:06:04+00:00",
+      "summary": "An exponential quiz for the shortest day of the year",
+      "words": 367,
+      "minutes": 2,
+      "full_text_in_feed": false,
+      "score": 0.9,
       "matched": [
-        "regulation",
+        "agents"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
+      "title": "🔮 AI in science: oracle or telescope?",
+      "source": "Exponential View",
+      "author": "Azeem Azhar",
+      "published": "2026-12-19T11:21:42+00:00",
+      "summary": "Science has become harder and more expensive. AI could change that – and how we understand the world",
+      "words": 1419,
+      "minutes": 9,
+      "full_text_in_feed": true,
+      "score": -0.1,
+      "matched": [
         "reasoning"
       ],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/the-terrible-two",
+      "title": "The Terrible Two",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-22T21:45:26+00:00",
+      "summary": "...",
+      "words": 2760,
+      "minutes": 17,
+      "full_text_in_feed": true,
+      "score": -0.4,
+      "matched": [],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/acx-survey-results-2026",
+      "title": "ACX Survey Results 2026",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-18T22:13:43+00:00",
+      "summary": "...",
+      "words": 853,
+      "minutes": 5,
+      "full_text_in_feed": true,
+      "score": -1.4,
+      "matched": [
+        "jobs"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/load-bearing",
+      "title": "Load-Bearing",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-17T22:42:33+00:00",
+      "summary": "...",
+      "words": 2,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -2.9,
+      "matched": [],
       "done": false
     }
   ]
