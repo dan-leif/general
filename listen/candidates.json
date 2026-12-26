@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T17:15+00:00",
+  "generated": "2026-12-26T16:28+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 11630,
       "minutes": 73,
       "full_text_in_feed": true,
-      "score": 42.2,
+      "score": 41.7,
       "matched": [
         "ai safety",
         "alignment",
@@ -38,7 +38,7 @@
       "words": 10209,
       "minutes": 64,
       "full_text_in_feed": true,
-      "score": 36.3,
+      "score": 35.8,
       "matched": [
         "alignment",
         "agents",
@@ -50,37 +50,16 @@
       "done": false
     },
     {
-      "url": "https://latent.space/p/ainews-gpt-live-1-2",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-12-19T06:17:33+00:00",
-      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "words": 9073,
-      "minutes": 57,
-      "full_text_in_feed": true,
-      "score": 29.8,
-      "matched": [
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "frontier model"
-      ],
-      "done": false
-    },
-    {
       "url": "https://www.astralcodexten.com/p/what-child-is-this",
       "title": "What Child Is This",
       "source": "Astral Codex Ten",
       "author": "Scott Alexander",
       "published": "2026-12-24T20:48:59+00:00",
       "summary": "...",
-      "words": 4109,
+      "words": 4107,
       "minutes": 26,
       "full_text_in_feed": true,
-      "score": 27.6,
+      "score": 27.1,
       "matched": [
         "ai safety",
         "alignment",
@@ -92,23 +71,23 @@
       "done": false
     },
     {
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "source": "Interconnects AI",
-      "author": "Nathan Lambert",
-      "published": "2026-12-19T14:24:43+00:00",
-      "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-      "words": 2630,
-      "minutes": 16,
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "title": "[AINews] The $100M market for your company's data",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2026-12-23T07:44:11+00:00",
+      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "words": 9323,
+      "minutes": 58,
       "full_text_in_feed": true,
-      "score": 21.9,
+      "score": 26.3,
       "matched": [
         "ai safety",
+        "alignment",
         "agents",
         "claude",
         "anthropic",
-        "openai",
-        "regulation"
+        "openai"
       ],
       "done": false
     },
@@ -122,7 +101,7 @@
       "words": 1052,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 19.1,
+      "score": 18.7,
       "matched": [
         "claude",
         "anthropic",
@@ -140,7 +119,7 @@
       "words": 2640,
       "minutes": 16,
       "full_text_in_feed": true,
-      "score": 16.3,
+      "score": 15.9,
       "matched": [
         "agents",
         "claude",
@@ -161,7 +140,7 @@
       "words": 2853,
       "minutes": 18,
       "full_text_in_feed": true,
-      "score": 15.0,
+      "score": 14.6,
       "matched": [
         "agents",
         "claude",
@@ -182,7 +161,7 @@
       "words": 1090,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 6.0,
+      "score": 5.6,
       "matched": [
         "claude",
         "anthropic"
@@ -199,7 +178,7 @@
       "words": 632,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": 3.2,
+      "score": 2.8,
       "matched": [
         "agents",
         "anthropic"
@@ -216,10 +195,24 @@
       "words": 3663,
       "minutes": 23,
       "full_text_in_feed": true,
-      "score": 3.0,
+      "score": 2.5,
       "matched": [
         "agents"
       ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
+      "title": "🔮 Why AI might reverse the science slowdown",
+      "source": "Exponential View",
+      "author": "",
+      "published": "2026-12-26T11:43:44+00:00",
+      "summary": "Silos, slow experiments and complexity are holding discovery back.",
+      "words": 1667,
+      "minutes": 10,
+      "full_text_in_feed": true,
+      "score": -0.1,
+      "matched": [],
       "done": false
     },
     {
@@ -232,7 +225,7 @@
       "words": 607,
       "minutes": 4,
       "full_text_in_feed": true,
-      "score": 0.1,
+      "score": -0.4,
       "matched": [
         "jobs"
       ],
@@ -248,25 +241,9 @@
       "words": 197,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.0,
+      "score": -0.5,
       "matched": [
         "regulation"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/monday-data-exponential-quiz",
-      "title": "📈 How long would last year take today?",
-      "source": "Exponential View",
-      "author": "Hannah Petrovic",
-      "published": "2026-12-21T12:06:04+00:00",
-      "summary": "An exponential quiz for the shortest day of the year",
-      "words": 367,
-      "minutes": 2,
-      "full_text_in_feed": false,
-      "score": -0.1,
-      "matched": [
-        "agents"
       ],
       "done": false
     },
@@ -280,7 +257,7 @@
       "words": 972,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": -0.9,
+      "score": -1.4,
       "matched": [],
       "done": false
     },
@@ -294,7 +271,7 @@
       "words": 92,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.0,
+      "score": -1.5,
       "matched": [],
       "done": false
     },
@@ -308,7 +285,7 @@
       "words": 135,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.0,
+      "score": -1.5,
       "matched": [],
       "done": false
     },
@@ -322,7 +299,7 @@
       "words": 2760,
       "minutes": 17,
       "full_text_in_feed": true,
-      "score": -1.4,
+      "score": -1.9,
       "matched": [],
       "done": false
     }
