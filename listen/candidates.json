@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T16:59+00:00",
+  "generated": "2026-12-28T20:53+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,7 @@
       "words": 11630,
       "minutes": 73,
       "full_text_in_feed": true,
-      "score": 41.2,
+      "score": 40.6,
       "matched": [
         "ai safety",
         "alignment",
@@ -38,7 +38,7 @@
       "words": 10209,
       "minutes": 64,
       "full_text_in_feed": true,
-      "score": 35.3,
+      "score": 34.7,
       "matched": [
         "alignment",
         "agents",
@@ -59,7 +59,7 @@
       "words": 4107,
       "minutes": 26,
       "full_text_in_feed": true,
-      "score": 26.6,
+      "score": 26.0,
       "matched": [
         "ai safety",
         "alignment",
@@ -80,7 +80,7 @@
       "words": 9323,
       "minutes": 58,
       "full_text_in_feed": true,
-      "score": 25.8,
+      "score": 25.2,
       "matched": [
         "ai safety",
         "alignment",
@@ -101,7 +101,7 @@
       "words": 1052,
       "minutes": 7,
       "full_text_in_feed": true,
-      "score": 18.1,
+      "score": 17.6,
       "matched": [
         "claude",
         "anthropic",
@@ -119,7 +119,7 @@
       "words": 2640,
       "minutes": 16,
       "full_text_in_feed": true,
-      "score": 15.4,
+      "score": 14.8,
       "matched": [
         "agents",
         "claude",
@@ -127,44 +127,6 @@
         "openai",
         "regulation",
         "jobs"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "title": "Machines I Built in My Sleep",
-      "source": "One Useful Thing",
-      "author": "Ethan Mollick",
-      "published": "2026-12-21T19:38:51+00:00",
-      "summary": "Led by Opus 5.6, things are changing fast",
-      "words": 2853,
-      "minutes": 18,
-      "full_text_in_feed": true,
-      "score": 14.1,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "regulation",
-        "jobs"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "James O'Donnell",
-      "published": "2026-12-21T19:26:41+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes…",
-      "words": 1090,
-      "minutes": 7,
-      "full_text_in_feed": true,
-      "score": 5.1,
-      "matched": [
-        "claude",
-        "anthropic"
       ],
       "done": false
     },
@@ -178,7 +140,7 @@
       "words": 838,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 2.8,
+      "score": 2.2,
       "matched": [
         "ai safety"
       ],
@@ -194,10 +156,55 @@
       "words": 3663,
       "minutes": 23,
       "full_text_in_feed": true,
-      "score": 2.0,
+      "score": 1.4,
       "matched": [
         "agents"
       ],
+      "done": false
+    },
+    {
+      "url": "https://www.exponentialview.co/p/solar-after-sunset",
+      "title": "🔮 Solar after sunset",
+      "source": "Exponential View",
+      "author": "Hannah Petrovic",
+      "published": "2026-12-28T11:24:27+00:00",
+      "summary": "Cheap batteries extend our solar supercycle model. But flying cars and humanoid robots will need another breakthrough.",
+      "words": 3032,
+      "minutes": 19,
+      "full_text_in_feed": true,
+      "score": -0.2,
+      "matched": [],
+      "done": false
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "title": "AI in science: 5 existential questions, answered",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "author": "Daniel Grushkin",
+      "published": "2026-12-22T10:00:00+00:00",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study…",
+      "words": 2331,
+      "minutes": 15,
+      "full_text_in_feed": true,
+      "score": -0.2,
+      "matched": [
+        "anthropic",
+        "jobs"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "title": "2026 was the year that AI changed security forever",
+      "source": "AI - Ars Technica",
+      "author": "Dan Goodin",
+      "published": "2026-12-28T13:00:38+00:00",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "words": 152,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -0.2,
+      "matched": [],
       "done": false
     },
     {
@@ -210,24 +217,8 @@
       "words": 1667,
       "minutes": 10,
       "full_text_in_feed": true,
-      "score": -0.6,
+      "score": -1.2,
       "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://www.exponentialview.co/p/the-exponential-gap-in-2027",
-      "title": "🔮 The exponential gap in 2027",
-      "source": "Exponential View",
-      "author": "",
-      "published": "2026-12-23T22:18:38+00:00",
-      "summary": "Cyberattacks, sovereignty, the midterms and the AI economy: my read on the year ahead",
-      "words": 607,
-      "minutes": 4,
-      "full_text_in_feed": true,
-      "score": -0.9,
-      "matched": [
-        "jobs"
-      ],
       "done": false
     },
     {
@@ -240,7 +231,7 @@
       "words": 197,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.0,
+      "score": -1.6,
       "matched": [
         "regulation"
       ],
@@ -256,7 +247,7 @@
       "words": 972,
       "minutes": 6,
       "full_text_in_feed": true,
-      "score": -1.9,
+      "score": -2.5,
       "matched": [],
       "done": false
     },
@@ -270,21 +261,7 @@
       "words": 92,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -2.0,
-      "matched": [],
-      "done": false
-    },
-    {
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "source": "AI - Ars Technica",
-      "author": "Ashley Belanger",
-      "published": "2026-12-23T17:22:03+00:00",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "words": 135,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": -2.0,
+      "score": -2.5,
       "matched": [],
       "done": false
     },
@@ -298,7 +275,7 @@
       "words": 2760,
       "minutes": 17,
       "full_text_in_feed": true,
-      "score": -2.4,
+      "score": -3.0,
       "matched": [],
       "done": false
     }
