@@ -1,50 +1,12 @@
 {
-  "generated": "2026-12-30T22:44+00:00",
+  "generated": "2026-12-31T17:57+00:00",
   "feeds_checked": 14,
-  "errors": [],
+  "errors": [
+    "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
+    "https://thezvi.substack.com/feed: HTTP Error 403: Forbidden",
+    "https://garymarcus.substack.com/feed: HTTP Error 403: Forbidden"
+  ],
   "items": [
-    {
-      "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
-      "title": "Anthropic and Alignment",
-      "source": "Don't Worry About the Vase",
-      "author": "Zvi Mowshowitz",
-      "published": "2026-12-30T16:40:53+00:00",
-      "summary": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals.",
-      "words": 7041,
-      "minutes": 44,
-      "full_text_in_feed": true,
-      "score": 39.9,
-      "matched": [
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
-      "title": "AI #200: Inside the OODA Loop",
-      "source": "Don't Worry About the Vase",
-      "author": "Zvi Mowshowitz",
-      "published": "2026-12-24T13:58:27+00:00",
-      "summary": "Things are even faster and more out of control.",
-      "words": 19207,
-      "minutes": 120,
-      "full_text_in_feed": true,
-      "score": 36.8,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
     {
       "url": "https://latent.space/p/ainews-declaude",
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
@@ -55,7 +17,7 @@
       "words": 6237,
       "minutes": 39,
       "full_text_in_feed": true,
-      "score": 35.2,
+      "score": 34.8,
       "matched": [
         "alignment",
         "agents",
@@ -63,48 +25,6 @@
         "anthropic",
         "openai",
         "frontier model"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://latent.space/p/ainews-agent-oversight",
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-12-24T08:09:05+00:00",
-      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "words": 10209,
-      "minutes": 64,
-      "full_text_in_feed": true,
-      "score": 33.7,
-      "matched": [
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "regulation"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
-      "title": "METR at Anthropic: The Control Report",
-      "source": "Don't Worry About the Vase",
-      "author": "Zvi Mowshowitz",
-      "published": "2026-12-25T12:57:06+00:00",
-      "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11.",
-      "words": 10261,
-      "minutes": 64,
-      "full_text_in_feed": true,
-      "score": 32.3,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
       ],
       "done": false
     },
@@ -118,7 +38,7 @@
       "words": 8715,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 28.7,
+      "score": 28.3,
       "matched": [
         "alignment",
         "agents",
@@ -139,7 +59,7 @@
       "words": 4107,
       "minutes": 26,
       "full_text_in_feed": true,
-      "score": 25.0,
+      "score": 24.6,
       "matched": [
         "ai safety",
         "alignment",
@@ -147,6 +67,47 @@
         "claude",
         "anthropic",
         "openai"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2026-12-31T06:33:49+00:00",
+      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "words": 8037,
+      "minutes": 50,
+      "full_text_in_feed": true,
+      "score": 21.8,
+      "matched": [
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "frontier model",
+        "regulation"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear",
+      "title": "The Time You Didn’t Hear",
+      "source": "Hyperdimensional",
+      "author": "Dean W. Ball",
+      "published": "2026-12-31T13:31:51+00:00",
+      "summary": "A bit on 2026; more on the year ahead",
+      "words": 4613,
+      "minutes": 29,
+      "full_text_in_feed": true,
+      "score": 17.9,
+      "matched": [
+        "ai safety",
+        "agents",
+        "claude",
+        "openai",
+        "ai policy"
       ],
       "done": false
     },
@@ -160,51 +121,13 @@
       "words": 2092,
       "minutes": 13,
       "full_text_in_feed": true,
-      "score": 16.5,
+      "score": 16.1,
       "matched": [
         "ai safety",
         "agents",
         "claude",
         "anthropic",
         "open source"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
-      "title": "AI is giving people an extreme case of future shock",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "author": "Lee Vinsel",
-      "published": "2026-12-24T10:00:00+00:00",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
-      "words": 2640,
-      "minutes": 16,
-      "full_text_in_feed": true,
-      "score": 13.7,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "regulation",
-        "jobs"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "title": "Anthropic has lost the plot",
-      "source": "Marcus on AI",
-      "author": "Gary Marcus",
-      "published": "2026-12-28T12:30:15+00:00",
-      "summary": "Their arrogance appears to know no bounds",
-      "words": 374,
-      "minutes": 2,
-      "full_text_in_feed": false,
-      "score": 12.8,
-      "matched": [
-        "claude",
-        "anthropic"
       ],
       "done": false
     },
@@ -218,45 +141,12 @@
       "words": 2430,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 12.5,
+      "score": 12.1,
       "matched": [
         "agents",
         "claude",
         "openai",
         "reasoning"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
-      "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
-      "source": "Marcus on AI",
-      "author": "Gary Marcus",
-      "published": "2026-12-27T13:40:20+00:00",
-      "summary": "It’s hard to make sense of their $2.1 trillion valuation",
-      "words": 126,
-      "minutes": 1,
-      "full_text_in_feed": false,
-      "score": 8.3,
-      "matched": [
-        "anthropic"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://garymarcus.substack.com/p/power-and-irresponsibility-versus",
-      "title": "Power and (ir)responsibility, versus results",
-      "source": "Marcus on AI",
-      "author": "Gary Marcus",
-      "published": "2026-12-30T15:35:59+00:00",
-      "summary": "Silicon Valley may want to kill us or take our jobs, but so far the payoff from their products has been modest.",
-      "words": 323,
-      "minutes": 2,
-      "full_text_in_feed": false,
-      "score": 5.9,
-      "matched": [
-        "claude",
-        "anthropic"
       ],
       "done": false
     },
@@ -270,10 +160,52 @@
       "words": 838,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 1.2,
+      "score": 0.8,
       "matched": [
         "ai safety"
       ],
+      "done": false
+    },
+    {
+      "url": "https://www.understandingai.org/p/we-made-17-predictions-about-2026",
+      "title": "We made 17 predictions about 2026 — here’s how we did",
+      "source": "Understanding AI",
+      "author": "Timothy B. Lee",
+      "published": "2026-12-31T16:41:59+00:00",
+      "summary": "We had nine good predictions and eight not-so-good ones.",
+      "words": 67,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -0.0,
+      "matched": [],
+      "done": false
+    },
+    {
+      "url": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
+      "title": "Vox Populi 68% Vox Dei",
+      "source": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "published": "2026-12-31T02:08:07+00:00",
+      "summary": "...",
+      "words": 805,
+      "minutes": 5,
+      "full_text_in_feed": true,
+      "score": -0.3,
+      "matched": [],
+      "done": false
+    },
+    {
+      "url": "https://www.understandingai.org/p/tesla-is-playing-chess-now",
+      "title": "Tesla is playing chess now",
+      "source": "Understanding AI",
+      "author": "Timothy B. Lee",
+      "published": "2026-12-30T22:43:46+00:00",
+      "summary": "Tesla has entered Waymo’s turf — and borrowed Waymo’s playbook.",
+      "words": 66,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -0.4,
+      "matched": [],
       "done": false
     },
     {
@@ -286,7 +218,7 @@
       "words": 2,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.3,
+      "score": -0.7,
       "matched": [],
       "done": false
     },
@@ -300,7 +232,7 @@
       "words": 3032,
       "minutes": 19,
       "full_text_in_feed": true,
-      "score": -1.2,
+      "score": -1.6,
       "matched": [],
       "done": false
     },
@@ -314,7 +246,7 @@
       "words": 152,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.2,
+      "score": -1.6,
       "matched": [],
       "done": false
     }
