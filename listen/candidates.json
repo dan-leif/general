@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T17:57+00:00",
+  "generated": "2027-01-01T18:18+00:00",
   "feeds_checked": 14,
   "errors": [
     "https://importai.substack.com/feed: HTTP Error 403: Forbidden",
@@ -17,7 +17,28 @@
       "words": 6237,
       "minutes": 39,
       "full_text_in_feed": true,
-      "score": 34.8,
+      "score": 34.3,
+      "matched": [
+        "alignment",
+        "agents",
+        "claude",
+        "anthropic",
+        "openai",
+        "frontier model"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://latent.space/p/ainews-grok-5",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "source": "Latent Space",
+      "author": "swyx .ai",
+      "published": "2027-01-01T02:03:22+00:00",
+      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "words": 9690,
+      "minutes": 61,
+      "full_text_in_feed": true,
+      "score": 28.7,
       "matched": [
         "alignment",
         "agents",
@@ -38,7 +59,7 @@
       "words": 8715,
       "minutes": 54,
       "full_text_in_feed": true,
-      "score": 28.3,
+      "score": 27.8,
       "matched": [
         "alignment",
         "agents",
@@ -46,48 +67,6 @@
         "anthropic",
         "openai",
         "frontier model"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://www.astralcodexten.com/p/what-child-is-this",
-      "title": "What Child Is This",
-      "source": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "published": "2026-12-24T20:48:59+00:00",
-      "summary": "...",
-      "words": 4107,
-      "minutes": 26,
-      "full_text_in_feed": true,
-      "score": 24.6,
-      "matched": [
-        "ai safety",
-        "alignment",
-        "agents",
-        "claude",
-        "anthropic",
-        "openai"
-      ],
-      "done": false
-    },
-    {
-      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
-      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-      "source": "Latent Space",
-      "author": "swyx .ai",
-      "published": "2026-12-31T06:33:49+00:00",
-      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-      "words": 8037,
-      "minutes": 50,
-      "full_text_in_feed": true,
-      "score": 21.8,
-      "matched": [
-        "agents",
-        "claude",
-        "anthropic",
-        "openai",
-        "frontier model",
-        "regulation"
       ],
       "done": false
     },
@@ -101,7 +80,7 @@
       "words": 4613,
       "minutes": 29,
       "full_text_in_feed": true,
-      "score": 17.9,
+      "score": 17.4,
       "matched": [
         "ai safety",
         "agents",
@@ -121,7 +100,7 @@
       "words": 2092,
       "minutes": 13,
       "full_text_in_feed": true,
-      "score": 16.1,
+      "score": 15.6,
       "matched": [
         "ai safety",
         "agents",
@@ -141,12 +120,29 @@
       "words": 2430,
       "minutes": 15,
       "full_text_in_feed": true,
-      "score": 12.1,
+      "score": 11.5,
       "matched": [
         "agents",
         "claude",
         "openai",
         "reasoning"
+      ],
+      "done": false
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "title": "Grok 5 and River-1-Base",
+      "source": "Simon Willison's Weblog: Entries",
+      "author": "",
+      "published": "2026-12-31T23:33:36+00:00",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just…",
+      "words": 451,
+      "minutes": 3,
+      "full_text_in_feed": true,
+      "score": 3.6,
+      "matched": [
+        "anthropic",
+        "openai"
       ],
       "done": false
     },
@@ -160,10 +156,24 @@
       "words": 838,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": 0.8,
+      "score": 0.3,
       "matched": [
         "ai safety"
       ],
+      "done": false
+    },
+    {
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "source": "AI - Ars Technica",
+      "author": "Jeremy Hsu",
+      "published": "2027-01-01T12:00:59+00:00",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "words": 181,
+      "minutes": 1,
+      "full_text_in_feed": false,
+      "score": -0.1,
+      "matched": [],
       "done": false
     },
     {
@@ -176,7 +186,7 @@
       "words": 67,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.0,
+      "score": -0.5,
       "matched": [],
       "done": false
     },
@@ -190,7 +200,7 @@
       "words": 805,
       "minutes": 5,
       "full_text_in_feed": true,
-      "score": -0.3,
+      "score": -0.8,
       "matched": [],
       "done": false
     },
@@ -204,7 +214,7 @@
       "words": 66,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.4,
+      "score": -0.9,
       "matched": [],
       "done": false
     },
@@ -218,7 +228,7 @@
       "words": 2,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -0.7,
+      "score": -1.2,
       "matched": [],
       "done": false
     },
@@ -232,7 +242,7 @@
       "words": 3032,
       "minutes": 19,
       "full_text_in_feed": true,
-      "score": -1.6,
+      "score": -2.1,
       "matched": [],
       "done": false
     },
@@ -246,7 +256,7 @@
       "words": 152,
       "minutes": 1,
       "full_text_in_feed": false,
-      "score": -1.6,
+      "score": -2.1,
       "matched": [],
       "done": false
     }
